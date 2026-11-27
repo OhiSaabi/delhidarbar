@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171513">
+<title>Delhi Darbar website preview</title>
+<link rel="icon" href="data:,">
+<style>
+/* Partner cover for the rough 18 preview. One narrow column on the site's own black, white and mustard.
+   The one bold element is the mustard button that opens the website; everything else is quiet text. */
+@font-face{font-family:Archivo;src:url(site/img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{
+  color-scheme:dark;
+  --ink:#171513;      /* Delhi Darbar black */
+  --white:#FBFAF8;    /* site white */
+  --dim:#C6C0B8;      /* site secondary text */
+  --line:#3a3530;     /* site hairline on black */
+  --must:#D8A31E;     /* logo mustard */
+  --sans:Archivo,"Helvetica Neue",Arial,sans-serif;
+}
+html{background:var(--ink)}
+body{background:var(--ink);color:var(--white);font:400 16px/1.5 var(--sans);margin:0;
+  padding-block:max(32px,env(safe-area-inset-top,0px)) 56px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:520px;margin:0 auto;display:grid;gap:40px;min-width:0}
+.logo{display:block;width:132px;height:auto}
+h1{font:500 24px/1.2 var(--sans);font-stretch:112.5%;margin:28px 0 0;text-wrap:balance}
+.lead{margin:12px 0 0;color:var(--dim);max-width:44ch}
+.go{display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:28px;background:var(--must);color:var(--ink);
+  font-weight:600;font-size:18px;text-decoration:none;transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.btn:active{transform:scale(.97)}
+.alt{display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:var(--white);text-decoration:underline;
+  text-underline-offset:4px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--must);outline-offset:4px}
+h2{font:500 18px/1.3 var(--sans);font-stretch:112.5%;margin:0 0 10px}
+ul{margin:0;padding:0 0 0 18px;display:grid;gap:8px;color:var(--dim);max-width:60ch}
+li::marker{color:var(--line)}
+p{margin:0;color:var(--dim);max-width:60ch}
+footer{color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="logo" src="site/img/logo_DD_mustard.svg" width="344" height="198" alt="Delhi Darbar, Experience Wow!!">
+    <h1>Preview of the new Delhi Darbar website</h1>
+    <p class="lead">Made for phones. Try it the way a guest would. Choose a house, open the menu, add a few dishes and book a table.</p>
+  </header>
+
+  <div class="go">
+    <a class="btn" href="site/index.html">Open the website</a>
+    <a class="alt" href="site/costa-adeje/menu.html">Or go straight to the Costa Adeje menu</a>
+  </div>
+
+  <section>
+    <h2>Nothing here is real yet</h2>
+    <ul>
+      <li>Orders and bookings send nothing and charge nothing. No house receives them.</li>
+      <li>Dishes and prices are still being checked, so a few may be missing or out of date.</li>
+      <li>Points are not set yet, so no house shows a points rate.</li>
+      <li>Apple Pay and Google Pay come later.</li>
+      <li>English or Spanish is at the top right of every house page, and at the foot of the front page.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Your comments</h2>
+    <p>Send them to Saabi on WhatsApp. Say the page and what you saw, for example Santa Cruz menu, prices too small. A screenshot helps.</p>
+  </section>
+
+  <footer>Preview made 27 Nov 2026. This is not the live delhidarbar.es website.</footer>
+</main>
+</body>
+</html>

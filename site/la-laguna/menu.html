@@ -1,0 +1,530 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171513"><title>Delhi Darbar La Laguna</title><link rel="icon" href="data:,"><link rel="expect" href="#end" blocking="render"><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script><style>@font-face{font-family:Archivo;src:url(../img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--ink:#171513;--lift:#211e1b;--paper:#FFFFFF;--text:#171513;--soft:#57524C;--must:#D8A31E;--white:#FBFAF8;--dim:#C6C0B8;--line:#E4E2DF;--line2:#3a3530;--serif:Archivo,system-ui,sans-serif;--sans:Archivo,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;font:400 18px/1.5 var(--sans);background:var(--ink);color:var(--white)}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}ul{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--must);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:26px;font-weight:600;font-size:18px;white-space:nowrap;transition:transform .15s}
+.btn:active{transform:scale(.98)}.btn.fill{background:var(--must);color:var(--ink)}.btn.line{box-shadow:inset 0 0 0 1.5px currentColor}.btn[disabled]{background:#E4E2DF;color:#57524C;cursor:default}
+.lang{display:inline-flex}.lang button{min-width:44px;min-height:44px;font-weight:500;color:var(--dim)}.lang button[aria-pressed=true]{color:var(--white);text-decoration:underline;text-decoration-color:var(--must);text-decoration-thickness:2px;text-underline-offset:6px}
+
+
+/* page to page: the dark band and the logo stay, the name moves, the rest fades */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-group(*){animation-duration:.62s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(root){animation:vo .3s ease both}::view-transition-new(root){animation:vi .4s ease both}
+::view-transition-old(word),::view-transition-new(word){height:100%;width:auto}
+::view-transition-old(name),::view-transition-new(name){width:100%;height:100%;object-fit:contain}
+::view-transition-group(band){background:#171513}::view-transition-old(band):not(:only-child),::view-transition-old(bar):not(:only-child){display:none}
+::view-transition-new(band){animation:none;width:100%;height:100%;object-fit:none;object-position:50% 50%}
+::view-transition-new(bar){animation:none}::view-transition-new(bar):only-child{animation:vi .3s .14s ease both}::view-transition-old(bar):only-child{animation:vo .12s ease both}
+@keyframes vo{to{opacity:0}}@keyframes vi{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-property:opacity,color,background-color,border-color,box-shadow!important;animation:none!important}}
+:root{--hh:clamp(92px,15svh,150px);--w:min(100vw,430px);--x:calc((100vw - var(--w))/2);--sl:72px;--bar:76px}
+html{background:#fff;overflow-x:clip}body{background:#fff;color:var(--ink);overflow-x:clip}
+.col{width:var(--w);margin:0 auto;position:relative}
+.hd{position:fixed;z-index:30;top:0;left:var(--x);width:var(--w);height:var(--h,var(--sl));background:var(--ink);color:var(--dim);display:grid;grid-template-columns:60px 1fr 60px;align-items:center;justify-items:center;view-transition-name:band}
+.hd .lo{display:grid;place-items:center;height:100%}.hd img{height:calc(var(--h,var(--sl))*.72);width:auto;max-width:none;view-transition-name:logo}
+.hd .ic{width:48px;height:48px;display:grid;place-items:center;font-weight:500;font-size:16px}.hd svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.bar{position:fixed;z-index:25;bottom:0;left:var(--x);width:var(--w);background:var(--ink);color:var(--white);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:10px;view-transition-name:bar}.bar .btn{padding:0 4px}.bar.has{grid-template-columns:minmax(max-content,1.25fr) 1fr}.bar.has .btn{font-size:16px;padding:0 14px}.btn.fill .nb{background:var(--ink);color:var(--white)}.bar .nb{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;margin-left:10px;border-radius:13px;background:var(--white);color:var(--ink);font:600 16px/1 var(--sans);font-variant-numeric:tabular-nums}
+h2{font:400 42px/1.08 var(--serif)}
+.u{display:inline-flex;align-items:center;min-height:48px;font-weight:500;text-decoration:underline;text-decoration-color:var(--must);text-decoration-thickness:2px;text-underline-offset:7px}
+.toast{position:fixed;z-index:60;left:calc(var(--x) + 16px);width:calc(var(--w) - 32px);bottom:calc(var(--bar) + 14px + env(safe-area-inset-bottom));background:var(--ink);color:var(--white);padding:14px 18px;border-radius:14px;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s}.toast.on{opacity:1}
+[hidden]{display:none!important}
+.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+/* what comes up the page settles in, once */
+@media (prefers-reduced-motion:no-preference){.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i,0)*45ms)}.js .rv.seen{opacity:1;transform:none}}
+/* inner pages */
+.in2 .hd{--h:var(--sl)}.in2 main{padding:calc(var(--sl) + 30px) 24px calc(var(--bar) + 48px);min-height:100svh}
+h1.t{font:400 42px/1.06 var(--serif)}.at{color:var(--soft);margin-top:4px}
+.chips{display:grid;gap:8px}.chips button{min-height:48px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d;transition:background .2s,color .2s;font-variant-numeric:tabular-nums}.chips button[aria-pressed=true]{background:var(--ink);color:var(--white);box-shadow:none}
+.q4{grid-template-columns:repeat(4,1fr)}.q7{grid-template-columns:repeat(7,1fr);gap:5px}.q2{grid-template-columns:1fr 1fr}@media(max-width:383px){.q7{grid-template-columns:repeat(4,1fr);gap:8px}}.wh{grid-template-columns:1.35fr 1fr}.py{grid-template-columns:1fr 1.5fr}.q4.tq{grid-template-columns:1fr 1fr}@media(max-width:340px){.py{grid-template-columns:1fr}.q4{grid-template-columns:repeat(3,1fr)}.wh{grid-template-columns:1fr}}
+fieldset{border:0;margin:0;padding:0;min-width:0}.fl{display:block;margin-top:30px}.fl>legend,.fl>.lb{display:block;font:400 21px/1.2 var(--serif);padding:0;margin-bottom:12px}
+.fl input,.fl textarea,.fl select{display:block;width:100%;min-height:50px;border:0;border-bottom:1.5px solid #8b857d;border-radius:0;background:#fff;padding:0;font:400 18px/1.4 var(--sans);color:var(--ink)}.fl textarea{padding-top:12px;min-height:76px;resize:none}.fl input:focus,.fl textarea:focus{outline:0;border-bottom:2.5px solid var(--must)}.fl ::placeholder{color:#736d66;opacity:1}
+.fl+.fl.tight{margin-top:22px}.dt{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:50px;border-bottom:1.5px solid #8b857d;font-size:18px}.dt svg{width:22px;height:22px;fill:none;stroke:var(--soft);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.dt input{position:absolute;inset:0;opacity:0;min-height:100%;cursor:pointer}.dt:focus-within{border-bottom:2.5px solid var(--must)}
+.fe{display:block;color:#9b1c1c;font:500 16px/1.4 var(--sans);margin-top:10px}.fl.bad input,.fl.bad textarea,.fl.bad .dt{border-bottom-color:#9b1c1c}.fl.bad .chips button{box-shadow:inset 0 0 0 1.5px #9b1c1c}.priv{color:var(--soft);font-size:16px;margin-top:30px}.priv button{display:inline;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:var(--ink)}.bar.one{grid-template-columns:1fr}.hint{color:var(--soft);margin-top:12px}.fl.bad .hint{color:#9b1c1c;font-weight:500}
+.w{display:inline-block;animation:wr .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*90ms)}@keyframes wr{from{opacity:0;transform:translateY(5px)}}
+
+html{scroll-padding-top:calc(var(--sl) + 72px)}
+.in2 main{padding-bottom:calc(var(--bar) + 60px)}
+.top{margin-bottom:22px}.top h1{font:400 42px/1.06 var(--serif)}.top p{margin-top:8px;color:var(--soft)}.top .w2{color:var(--ink);margin-top:20px;max-width:17ch;text-wrap:balance}
+.cats{position:sticky;z-index:20;top:calc(var(--sl) - 1px);margin:0 -24px;background:#fff;display:flex;overflow-x:auto;scrollbar-width:none;padding:0 14px;scroll-behavior:smooth;box-shadow:0 10px 12px #fff}.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;min-height:56px;display:flex;align-items:center;padding:0 10px;font:400 21px/1 var(--serif);color:var(--soft)}.cats a span{padding:6px 0;background:linear-gradient(var(--must),var(--must)) 0 100%/0 2px no-repeat;transition:background-size .45s cubic-bezier(.22,1,.36,1),color .3s}.cats a[aria-current=true]{color:var(--ink)}.cats a[aria-current=true] span{background-size:100% 2px}
+.sec{padding-top:58px}.hr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:16px}.kl{color:var(--ink);white-space:nowrap;padding:12px 0;margin-block:-12px;text-decoration:underline;text-underline-offset:4px}.note{color:var(--soft);margin:10px 0 0;max-width:36ch;text-wrap:pretty}.note a{color:var(--ink);white-space:nowrap;display:inline-block;padding:9px 0;text-decoration:underline;text-underline-offset:4px}.note a.tl{display:inline;padding:13px 0}.list{margin-top:26px}.sec h2 span{display:inline-block}
+.it{display:grid;grid-template-columns:1fr auto;gap:0 14px;padding:9px 0}.it h3{font:400 21px/1.25 var(--serif);padding-top:11px;text-wrap:wrap}.it .d{font-size:16px;line-height:1.45;color:var(--soft);margin-top:3px;text-wrap:pretty}
+.add{display:flex;align-items:center;gap:10px;min-height:48px;align-self:start;font:700 21px/1 var(--serif)}.add i{width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #8b857d;display:grid;place-items:center;font:500 18px/1 var(--sans);transition:background .25s,box-shadow .25s}.add i svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}.add.on i{background:var(--must);box-shadow:none}.add.on i{animation:pop .4s cubic-bezier(.22,1,.36,1)}@keyframes pop{from{transform:scale(.6)}}
+.as{white-space:nowrap;display:inline-block;padding:12px 6px;margin:-12px -6px;cursor:pointer}.alg{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;margin-left:5px;vertical-align:-2px;color:#fff}.alg:first-child{margin-left:0}.alg svg{width:17px;height:17px}.an{display:block;font:400 16px/1.45 var(--sans);color:var(--ink);margin-top:4px}
+.alg-C{background:#3A9BD0}.alg-D{background:#6B3A1F}.alg-E{background:#C67810}.alg-G{background:#E08A2B}.alg-N{background:#C4402F}.alg-So{background:#3E9A48}.alg-Su{background:#8A2D76}
+.desk{position:sticky;top:calc(var(--sl) + 54px);z-index:15;background:#fff;margin:52px -24px 0;padding:6px 24px 10px;box-shadow:0 22px 16px 0 #fff}.desk p{font:400 21px/1.28 var(--serif);text-wrap:balance}.desk .btn{margin-top:10px;min-height:48px;padding:0 18px;font-size:16px}.desk .btn[hidden],.desk .u[hidden]{display:none}.desk .u{font-size:16px;line-height:1.3;text-align:left;margin-top:4px}
+.st{margin-top:26px;scroll-margin-top:130px}.st legend{font:400 28px/1.2 var(--serif);padding:0 0 6px}
+.ch{display:grid;grid-template-columns:28px 1fr auto;gap:0 12px;padding:10px 0;min-height:48px;cursor:pointer;align-items:start}.ch input{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:1px 0 0;border-radius:50%;box-shadow:inset 0 0 0 1.5px #8b857d;background:#fff;transition:box-shadow .25s}.ch input:checked{box-shadow:inset 0 0 0 7.5px var(--ink)}.ch b{font:400 21px/1.3 var(--serif)}.ch small{display:block;font-size:16px;line-height:1.45;color:var(--soft);margin-top:2px;text-wrap:pretty}.ch em{font:700 21px/1.3 var(--serif)}.st .fe{margin:4px 0 8px}
+.fine{padding-top:64px}.lh{font:400 21px/1.25 var(--serif);margin-bottom:14px}.leg{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.leg span{display:inline-flex;align-items:center;gap:7px}.leg .alg{margin:0}
+.pts{padding-top:64px}.pts p{margin-top:10px;text-wrap:pretty}
+.bar .tot{justify-content:space-between;padding:0 24px}.bar.emp{grid-template-columns:1fr auto;align-items:center}.bar .e{color:var(--dim);font-size:16px;line-height:1.3;padding-left:8px;text-wrap:balance}.bar.emp .btn{padding:0 20px;font-size:16px}
+dialog{border:0;padding:0;margin:auto auto 0;width:var(--w);max-width:none;max-height:92dvh;background:#fff;color:var(--ink);border-radius:22px 22px 0 0;overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:rgba(23,21,19,.62)}dialog.full{max-height:none;height:100dvh;border-radius:0}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:up .42s cubic-bezier(.22,1,.36,1)}dialog[open]::backdrop{animation:vi .3s}}@keyframes up{from{transform:translateY(60px);opacity:0}}
+.sh{padding:0 24px calc(28px + env(safe-area-inset-bottom))}.tp{position:sticky;top:0;z-index:6;background:#fff;display:grid;grid-template-columns:1fr 48px;align-items:center;margin:0 -24px;padding:12px 12px 6px 24px}.tp h2{font-size:28px}.x{width:48px;height:48px;display:grid;place-items:center}.x svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}
+.sh .btn.go{width:100%;margin-top:26px}.ft{position:sticky;bottom:0;z-index:6;background:#fff;margin:12px -24px calc(-28px - env(safe-area-inset-bottom));padding:12px 24px calc(22px + env(safe-area-inset-bottom))}.ft .btn.go{margin:0}.sh .btn.go.p{justify-content:space-between}
+.ln{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0}.ln b{font:400 21px/1.25 var(--serif)}.ln small{display:block;font-size:16px;color:var(--soft)}.ln>span{font:700 21px/1.25 var(--serif)}.q{display:flex;align-items:center;gap:4px;margin:6px 0 0 -12px}.q button{width:48px;height:48px;display:grid;place-items:center;font-size:21px}.q span{min-width:24px;text-align:center;font-weight:500}
+.sum{display:flex;justify-content:space-between;font:700 28px/1.2 var(--serif);margin-top:18px;font-variant-numeric:tabular-nums}
+.sh .desk{top:59px;z-index:5;margin-top:0;background:#fff}
+.ok .sen{margin-top:28px;font:400 28px/1.26 var(--serif);text-wrap:balance}.ok p+p{margin-top:16px}.ok p{text-wrap:pretty}.ok .ln{padding:8px 0}.ok .sum{margin:8px 0 24px}.ok .ln:first-of-type{margin-top:26px}.ref{font-weight:600;font-variant-numeric:tabular-nums}.ok .tl{display:inline-block;padding:9px 0;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.two .fl{margin-top:22px}
+.tip summary{min-height:48px;display:flex;align-items:center;font:400 21px/1.2 var(--serif);cursor:pointer;margin-top:24px;list-style:none}.tip summary::-webkit-details-marker{display:none}
+@media(max-height:700px){.desk p{font-size:18px}}
+@media(max-height:640px){.sh .desk{position:static}.top{margin-bottom:8px}.sec:first-child{padding-top:2px}.cats{transition:opacity .25s}.incur .cats{opacity:0;pointer-events:none}.incur main .desk{top:calc(var(--sl) - 6px)}main .desk .btn{margin-top:6px}}
+@media(max-width:340px){h2{font-size:28px}.desk p{font-size:18px}.desk .btn{padding:0 12px;white-space:nowrap}}
+/* Theme A, chosen by Saabi on 26 Nov 2026 ("Theme A"). Laid last on every page, so it wins over app.css and page.css.
+   27 Nov 2026 Saabi: "we change fonts. they are too thick. we use modern font which go well with whole theme also."
+   Eczar 800 is gone. The whole site is one family, Archivo, with display text lighter and wider (r16.css). */
+:root{--disp:Archivo,system-ui,sans-serif;--serif:Archivo,system-ui,sans-serif}
+h1,h2,h3{font-family:var(--disp);font-weight:800}
+/* cover */
+.hs a{padding:clamp(15px,2.7svh,25px) 0}
+.hs b{font:800 28px/1.2 var(--disp)}
+.hs span{margin-top:4px}
+/* house page */
+.hero h1{font:800 46px/1.08 var(--disp)}
+h2{font:800 36px/1.08 var(--disp)}
+.chs a{font:800 23px/1.25 var(--disp)}
+footer .all{font:800 20px/1.2 var(--disp)}
+/* Rough 13, 26 Nov 2026: the 2027 pass on theme A ("it should look a website made in 2027, not 2020 or past").
+   Laid after theme.css on every page by build.py, so it wins at equal specificity.
+   One ground for the whole site, black #171513, with no white sheet on any page.
+   One raised surface, #211E1B, for tiles, search, sheets and the toast.
+   One floating dock at the foot, the only glass on the site.
+   Mustard stays where theme A had it: logo, focus ring, link underline, main button. */
+:root{color-scheme:dark;--paper:#171513;--text:#FBFAF8;--soft:#C6C0B8;--line:#3a3530;--bar:84px}
+html,body{background:var(--ink)}
+body{color:var(--white)}
+.btn[disabled]{background:var(--line2);color:#8b857d}
+
+/* the dock: outer radius 34 = button radius 26 + gap 8 */
+.bar{left:calc(var(--x) + 12px);width:calc(var(--w) - 24px);bottom:calc(12px + env(safe-area-inset-bottom));padding:8px;gap:8px;border-radius:34px;background:rgba(33,30,27,.74);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);box-shadow:inset 0 0 0 1px rgba(251,250,248,.1),inset 0 1px 0 rgba(251,250,248,.08),0 14px 34px rgba(23,21,19,.6)}
+@media(max-width:360px){.bar{left:calc(var(--x) + 8px);width:calc(var(--w) - 16px);padding:6px;gap:6px;border-radius:32px}}
+.toast{background:var(--lift);border-radius:18px;box-shadow:inset 0 0 0 1px rgba(251,250,248,.1),0 14px 34px rgba(23,21,19,.6)}
+
+/* menu on the dark ground */
+.top .w2,.cats a[aria-current=true],.kl,.note a,.an{color:var(--white)}
+.cats{background:var(--ink);box-shadow:0 10px 12px var(--ink)}
+main .desk{background:var(--ink);box-shadow:0 20px 16px -2px var(--ink)}
+.add.on i{color:var(--ink)}
+.ch input{background:transparent}.ch input:checked{box-shadow:inset 0 0 0 7.5px var(--white)}
+dialog{background:var(--lift);color:var(--white);box-shadow:inset 0 1px 0 rgba(251,250,248,.1)}
+dialog::backdrop{background:rgba(23,21,19,.8)}
+.tp,.ft{background:var(--lift)}
+.sh .desk{background:var(--lift);box-shadow:0 20px 16px -2px var(--lift)}
+/* search the menu */
+.srch{display:flex;align-items:center;gap:10px;height:48px;margin:0 0 10px;padding:0 18px;border-radius:24px;background:var(--lift);box-shadow:inset 0 0 0 1px var(--line2);cursor:text}
+.srch:focus-within{box-shadow:inset 0 0 0 2px var(--must)}
+.srch svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--dim);stroke-width:1.75;stroke-linecap:round}
+.srch input{flex:1;min-width:0;height:100%;border:0;background:transparent;color:var(--white);font:400 17px/1 var(--sans);outline:0;-webkit-appearance:none;appearance:none}
+.srch input::placeholder{color:#8b857d;opacity:1}
+.fnd .cats,.fnd .pts{display:none}
+.srn{color:var(--soft);margin-top:34px;text-wrap:balance}
+/* price, then one less, then the count: the minus sits beside the number it changes */
+.ctl{display:flex;align-items:center;gap:0;align-self:start}
+.ctl .pr{font:700 21px/1 var(--serif);min-height:48px;display:flex;align-items:center;padding-right:8px;font-variant-numeric:tabular-nums}
+.ctl .add{min-width:48px;justify-content:flex-end;gap:0}
+.ctl .dec{place-items:center end}
+.dec{width:48px;height:48px;display:grid;place-items:center}
+.dec i{width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #8b857d;display:grid;place-items:center}
+.dec svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}
+
+/* forms on the dark ground */
+.fl input,.fl textarea,.fl select{background:transparent;color:var(--white)}
+.fl ::placeholder{color:#8b857d}
+.chips button[aria-pressed=true]{background:var(--white);color:var(--ink)}
+.fe,.fl.bad .hint{color:#F26B6B}
+.fl.bad input,.fl.bad textarea,.fl.bad .dt{border-bottom-color:#F26B6B}
+.fl.bad .chips button{box-shadow:inset 0 0 0 1.5px #F26B6B}
+.priv button{color:var(--white)}
+/* booking: the next fourteen days as one row, the calendar for any later day */
+.ds{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -24px;padding:0 24px 2px;scroll-padding:0 24px;scroll-snap-type:x proximity}
+.ds::-webkit-scrollbar{display:none}
+.ds button{flex:none;min-width:64px;min-height:48px;padding:0 16px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d;white-space:nowrap;font-variant-numeric:tabular-nums;scroll-snap-align:start;transition:background .2s,color .2s}
+.ds button[aria-pressed=true]{background:var(--white);color:var(--ink);box-shadow:none}
+.ds button[disabled]{color:#8b857d;box-shadow:inset 0 0 0 1.5px var(--line2)}
+.ds+.dt{margin-top:12px}
+
+/* house page: the name on the logo axis, then the three things a guest comes for */
+.hp .hero{padding:calc(var(--hh) + 6svh) 24px 5svh}
+@media(max-height:700px){.hp .hero h1{font-size:36px}}
+@media(max-width:340px){.hp .hero h1{font-size:36px}}
+.hp .panel{background:none;color:var(--white);padding:0 16px 8px;text-align:center}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:132px;padding:22px 16px 20px;border-radius:28px;background:var(--lift);box-shadow:inset 0 0 0 1px var(--line2);color:var(--white);text-align:center;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.tile:active{transform:scale(.97)}
+.tile b{font:800 24px/1.12 var(--disp);text-wrap:balance}
+.tile span{font-size:16px;line-height:1.4;color:var(--dim);text-wrap:balance}
+.tile.go{grid-column:1/-1;min-height:188px;gap:8px}
+.tile.go b{font-size:34px;line-height:1.05}
+.tile.go span{max-width:28ch}
+.tile .u{font-style:normal;min-height:40px}
+.hp .sec{padding:56px 4px 0}
+.hp .sec h2{font-size:28px}
+.hp .chs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.hp .chs a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:24px;background:var(--lift);box-shadow:inset 0 0 0 1px var(--line2);font:600 17px/1.2 var(--sans);text-decoration:none;transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.hp .chs a:active{transform:scale(.97)}
+.hp .visit address{color:var(--white)}
+.hp #hrs{color:var(--dim)}
+.hp .visit .ln{gap:8px;margin-top:18px}
+.hp .visit .ln .u{padding:0 20px;border-radius:24px;background:var(--lift);box-shadow:inset 0 0 0 1px var(--line2);text-decoration:none}
+.hp footer{background:none;margin:72px 16px 0;border-top:1px solid var(--line2);padding:36px 8px calc(var(--bar) + 40px)}
+/* the tiles already offer Order and Book, so the dock waits until they leave the screen; with dishes chosen it stays */
+.hp .bar{transition:transform .45s cubic-bezier(.22,1,.36,1),opacity .3s,visibility 0s}
+.hp.tv .bar:not(.has){transform:translateY(calc(100% + 24px));opacity:0;visibility:hidden;pointer-events:none;transition:transform .4s cubic-bezier(.22,1,.36,1),opacity .3s,visibility 0s .4s}
+
+/* front page: language and location in one raised strip at the foot */
+.row{margin:0 12px calc(12px + env(safe-area-inset-bottom));padding:0 8px 0 18px;border-radius:28px;background:var(--lift);box-shadow:inset 0 0 0 1px rgba(251,250,248,.1)}
+/* Rough 14, 26 Nov 2026: the allergy filter beside the menu search.
+   One row: search takes the width, Allergies sits at its end in the same raised pill.
+   Open, it shows the seven allergens of the carta as toggles; a chosen one hides every dish that carries it.
+   Pressed toggles use the booking-day look (white fill, ink text), so the site keeps one chosen state. */
+.tools{display:flex;gap:8px;margin:0 0 10px}
+.tools .srch{flex:1;min-width:0;margin:0}
+.alb{flex:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px;border-radius:24px;background:var(--lift);box-shadow:inset 0 0 0 1px var(--line2);color:var(--white);font:600 16px/1 var(--sans);white-space:nowrap;transition:box-shadow .2s}
+/* with a count showing, the badge sits on the same centre as the pill's round end: outer radius 24 = badge radius 12 + gap 12 */
+.alb:has(#aln:not([hidden])){padding-right:12px}
+.alb[aria-expanded=true]{box-shadow:inset 0 0 0 1.5px var(--white)}
+.alb i{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 7px;border-radius:12px;background:var(--must);color:var(--ink);font:700 14px/1 var(--sans);font-style:normal;font-variant-numeric:tabular-nums}
+.alb:active,.alc button:active{transform:scale(.97)}
+.alp{padding:6px 0 2px}
+.alh{margin:0 0 12px;color:var(--soft)}
+.alc{display:flex;flex-wrap:wrap;gap:8px}
+.alc button{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px 0 12px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d;color:var(--white);font:500 16px/1.2 var(--sans);text-decoration:none;transition:background .2s,color .2s,transform .2s cubic-bezier(.22,1,.36,1)}
+.alc button[aria-pressed=true]{background:var(--white);color:var(--ink);box-shadow:none;text-decoration:none}
+.alc .alg{margin:0}
+.alst{display:flex;flex-wrap:wrap;align-items:center;column-gap:16px;margin:14px 0 4px;color:var(--soft);text-wrap:pretty}
+.alst span{flex:1 1 22ch}
+.alst .u{color:var(--white)}
+#alw .alq{margin:16px 0 4px}
+#alw{margin-bottom:6px}
+/* at 380 and under the row gives the search field the room, so a two word dish still fits */
+@media(max-width:380px){.tools .srch{padding:0 14px;gap:8px}.alb{padding:0 14px}}
+@media (prefers-reduced-motion:reduce){.alb,.alc button{transition:none}.alb:active,.alc button:active{transform:none}}
+/* Rough 15, 26 Nov 2026: less scrolling while ordering ("make scrolling less while ordering").
+   1. (rough 15 folded each curry step; rough 16 replaced the steps with a pop-up, so that rule is gone.)
+   2. Naan and rice come up under the main dish just added.
+   Row classes start with w; .wh alone is also the checkout When chips, so it is scoped to the row. */
+.it>.wt{grid-column:1/-1;min-width:0}
+.wt{padding:14px 0 10px}
+.wt .wh{font:400 21px/1.28 var(--serif);color:var(--white)}
+.wl{margin-top:12px;font-size:16px;line-height:1.4;color:var(--dim);display:flex;align-items:center;gap:8px}
+.wa{display:inline-flex;align-items:center}.wa .alg{vertical-align:0}
+.ws{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:8px -24px 0;padding:0 24px 2px;scroll-padding:0 24px;scroll-snap-type:x proximity;overscroll-behavior-x:contain}
+.ws::-webkit-scrollbar{display:none}
+.wc{flex:none;display:flex;align-items:center;gap:8px;min-height:48px;padding:0 6px 0 18px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d;white-space:nowrap;scroll-snap-align:start;color:var(--white);transition:transform .2s cubic-bezier(.22,1,.36,1)}
+.wc:active{transform:scale(.97)}
+.wc b{font:500 16px/1 var(--sans)}
+.wc .wp{font:600 16px/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--dim)}
+.wn{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:600 16px/1 var(--sans);font-style:normal}
+.wn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round}
+.wc.on .wn{background:var(--must);color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){.wc.on .wn{animation:pop .4s cubic-bezier(.22,1,.36,1)}.wt{animation:wi .5s cubic-bezier(.22,1,.36,1)}}
+@keyframes wi{from{opacity:0}}
+/* Fix 6, 27 Nov 2026: the soft fade under the docked curry box reached 34 px down (22 px under the section tabs) and lay
+   over the line the page had just brought up, so it read greyed out (Spanish "Pollo" 99 at the top of the letters against
+   250 for normal text). Every fade now ends 8 px under its bar, inside the 12 px gap the page leaves, and a line the page
+   stops inside it goes fully under the bar (tuck in menu.js). */
+.cats{box-shadow:0 6px 6px -4px var(--ink)}
+.sh .desk{box-shadow:0 6px 6px -4px var(--lift)}
+
+/* rough 16: one family. Names and headings in Archivo 500, a little wider (112.5 %); body stays Archivo 400 */
+:root{--dw:500;--dx:112.5%}
+h1,h2,h3,.hero h1,h1.t,.hs b,.chs a,footer .all,.tile b,.fl>legend,.fl>.lb,.wt .wh,.ctl .pr,.it h3,.st legend,.ch b,.ch em,.tp h2{font-weight:var(--dw);font-stretch:var(--dx);letter-spacing:-.01em}
+/* rough 16, 27 Nov 2026 Saabi: "when someone orders curry, pop up should happen like it happens on Biryani. Same way House
+   specials will also get to choose spice levels." A curry row is its sauce, priced from the cheapest main ingredient. */
+/* "from" sits over the price, so the cell is no wider than a plain price and the row keeps its width once the dish is added */
+.ctl .pr>span{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.ctl .pr small{font:400 14px/1 var(--sans);color:var(--dim);font-stretch:100%}
+/* the curry price sits in a <b>, which the browser sets at 700; it takes the 500 of every other price */
+.ctl .pr b{font-weight:inherit}
+/* rough 16: once the dish is in the order the minus takes the price's place and the price drops under the pair, so the
+   cell keeps its width and the name and description never re-wrap (since rough 13 they re-wrapped on every first tap) */
+.ctl.held{display:grid;grid-template-columns:auto 48px;align-items:start}
+.ctl.held .dec{grid-area:1/1;justify-self:end}
+.ctl.held .add{grid-area:1/2}
+.ctl.held .pr{grid-area:2/1;justify-self:end;min-height:0;transform:translateX(56px)}
+
+/* rough 17, 27 Nov 2026: motion only. Saabi "Yes, all 12", after the rough 16 read against emil-design-eng and choreograph.
+   Nothing here changes how a screen looks when it is still; it changes how things get there.
+   One easing family for the whole site: a sharp ease-out for anything the finger starts, the phone-sheet curve for the pop-up. */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-sheet:cubic-bezier(.32,.72,0,1)}
+
+/* 1 and 2. The pop-up is a sheet from the bottom edge: 300 ms up, 200 ms down (shut() in menu.js adds .out).
+   A transition, not a keyframe, so a sheet called back while it is going down turns round from where it is.
+   While it goes down it takes no taps, so a second tap on Add cannot add the dish twice. */
+@media(prefers-reduced-motion:no-preference){
+  dialog[open]{animation:none;transition:transform .3s var(--ease-sheet)}
+  dialog[open]::backdrop{animation:none;transition:opacity .3s var(--ease-sheet)}
+  @starting-style{dialog[open]{transform:translateY(100%)}dialog[open]::backdrop{opacity:0}}
+  dialog.out{transform:translateY(100%);transition-duration:.2s}
+  dialog.out::backdrop{opacity:0;transition-duration:.2s}
+}
+dialog.out{pointer-events:none}
+
+/* 3. The + tick and the naan and rice ticks grow from 90 %, 200 ms (was 60 %, 400 ms) */
+@keyframes pop{from{transform:scale(.9)}}
+@media(prefers-reduced-motion:no-preference){
+  .add.on i{animation:pop .2s var(--ease-out)}
+  .wc.on .wn{animation:pop .2s var(--ease-out)}
+}
+
+/* 4. The + and the minus give a little under the finger */
+.add i{transition:background .25s,box-shadow .25s,transform .16s var(--ease-out)}
+.dec i{transition:transform .16s var(--ease-out)}
+.add:active i,.dec:active i{transform:scale(.95)}
+
+/* 5. The naan and rice row fades in 250 ms, in the same frame the page makes room for it (was 500 ms) */
+@media(prefers-reduced-motion:no-preference){.wt{animation:wi .25s var(--ease-out)}}
+
+/* 6. New words in the order and booking sentence come in together, 200 ms, a fade only (was one by one, 90 ms apart, 500 ms each) */
+.w{animation:wr .2s var(--ease-out) both;animation-delay:0s}
+@keyframes wr{from{opacity:0}}
+
+/* 7. The section tab underline grows on transform, 250 ms (was background-size, 450 ms). Same 2 px bar, same place. */
+.cats a span{position:relative;background:none;transition:color .25s var(--ease-out)}
+.cats a span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--must);transform:scaleX(0);transform-origin:0 50%;transition:transform .25s var(--ease-out)}
+.cats a[aria-current=true] span::after{transform:scaleX(1)}
+
+/* 9. The house page list: 500 ms, 12 px, steps that shrink (0, 55, 100, 135, 160 ms) instead of 700 ms in even 45 ms steps */
+@media(prefers-reduced-motion:no-preference){
+  .js .rv{transform:translateY(12px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out);transition-delay:calc(var(--i,0)*(60ms - var(--i,0)*5ms))}
+}
+
+/* 10. The house page order bar goes away in 250 ms (was 400 ms); it still comes back in 450 ms */
+.hp.tv .bar:not(.has){transition:transform .25s var(--ease-out),opacity .2s,visibility 0s .25s}
+
+/* 11. Buttons: one press, 160 ms on the sharp ease-out, 97 % */
+.btn{transition:transform .16s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.alb{transition:box-shadow .2s,transform .16s var(--ease-out)}
+.alc button{transition:background .2s,color .2s,transform .16s var(--ease-out)}
+.wc{transition:transform .16s var(--ease-out)}
+
+/* 12. The minus and the price fade as they swap places, 150 ms, opacity only so the price keeps its 56 px shift */
+@keyframes fi{from{opacity:0}}@keyframes fb{from{opacity:0}}
+.ctl.held .dec,.ctl.held .pr{animation:fi .15s var(--ease-out)}
+.ctl .pr.fb{animation:fb .15s var(--ease-out)}
+
+/* 8. Reduce motion: nothing moves, but things still fade (app.css keeps opacity and colour transitions for everything).
+   The pop-up fades in 200 ms, the house lists fade with no steps, the front page list fades together. */
+@media(prefers-reduced-motion:reduce){
+  dialog[open]{transition:opacity .2s var(--ease-out)!important}
+  dialog[open]::backdrop{transition:opacity .2s var(--ease-out)}
+  @starting-style{dialog[open]{opacity:0}dialog[open]::backdrop{opacity:0}}
+  dialog.out,dialog.out::backdrop{opacity:0}
+  .js .rv{opacity:0;transition:opacity .3s var(--ease-out)!important}.js .rv.seen{opacity:1}
+  .hp .bar{transition:opacity .2s,visibility 0s!important}
+  .hp.tv .bar:not(.has){transition:opacity .2s,visibility 0s .2s!important}
+  .w{animation:wr .2s var(--ease-out) both!important}
+  .wt{animation:wi .25s var(--ease-out)!important}
+  .ctl.held .dec,.ctl.held .pr{animation:fi .15s var(--ease-out)!important}
+  .ctl .pr.fb{animation:fb .15s var(--ease-out)!important}
+  html:not(.still) .hs li{animation:fi .3s var(--ease-out) both!important}
+  .cats{scroll-behavior:auto}
+}
+
+/* rough 18, 27 Nov 2026. Saabi: "when multiple times one item is added, it should change total of that specific item also."
+   Once a dish is in the order, the number under the minus and the count is that dish's total: 3 x 5,95 shows 17,85.
+   The unit price stays in the row as an invisible ghost, so the price column keeps the width it had and no dish name
+   re-wraps. The total is drawn over it, right-aligned to the edge of the count, and runs leftwards under the minus when
+   it is longer. It changes in place, like the order bar count; the 150 ms fade of rough 17 still carries it in. */
+.ctl .pr{position:relative}
+.ctl.held .pr[data-lt]{visibility:hidden}
+.ctl.held .pr[data-lt]::after{content:attr(data-lt);visibility:visible;position:absolute;top:0;right:8px;white-space:nowrap}
+
+/* The naan and rice chips show the same total in place of their price. So the chips after it do not slide 9 px when a total
+   gains a digit (the 3rd naan, 8,50 to 12,75), every chip price has room for 00,00 from the start, right-aligned beside the
+   count, and grows leftwards into that room. The room is an invisible line of zero height under the price. */
+.wc .wp{text-align:right}
+.wc .wp::after{content:"00,00";display:block;height:0;overflow:hidden;visibility:hidden}
+</style></head><body class="in2"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="alg-G" viewBox="0 0 32 32"><rect x="15.2" y="15.0" width="1.6" height="14.0" rx="0.8" fill="#fff"/><ellipse cx="13.4" cy="18.5" rx="2.3" ry="4.3" transform="rotate(30 13.4 18.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="18.6" cy="18.5" rx="2.3" ry="4.3" transform="rotate(-30 18.6 18.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="13.4" cy="14.5" rx="2.3" ry="4.3" transform="rotate(30 13.4 14.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="18.6" cy="14.5" rx="2.3" ry="4.3" transform="rotate(-30 18.6 14.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="13.4" cy="10.5" rx="2.3" ry="4.3" transform="rotate(30 13.4 10.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="18.6" cy="10.5" rx="2.3" ry="4.3" transform="rotate(-30 18.6 10.5)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/><ellipse cx="16.0" cy="6.3" rx="2.2" ry="3.9" transform="rotate(0 16.0 6.3)" fill="#fff" stroke="var(--disc)" stroke-width="1.1"/></symbol><symbol id="alg-C" viewBox="0 0 32 32"><ellipse cx="16.0" cy="18.0" rx="7.5" ry="5.5" transform="rotate(0 16.0 18.0)" fill="#fff"/><circle cx="6.8" cy="11.2" r="3.0" fill="#fff"/><path d="M7.8 13.5 L10.0 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 18.0 L3.7 19.1" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 19.2 L5.1 22.6" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 20.4 L7.4 25.2" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.4" cy="16.2" r="1.1" fill="var(--disc)"/><circle cx="25.2" cy="11.2" r="3.0" fill="#fff"/><path d="M24.2 13.5 L22.0 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.5 18.0 L28.3 19.1" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.5 19.2 L26.9 22.6" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.5 20.4 L24.6 25.2" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.6" cy="16.2" r="1.1" fill="var(--disc)"/></symbol><symbol id="alg-E" viewBox="0 0 32 32"><path d="M12 25.5c-3.6 0-6-3-6-6.8C6 14 9 7 12 7s6 7 6 11.7c0 3.8-2.4 6.8-6 6.8z" fill="#fff"/><path d="M20.5 26c-3.6 0-6-3-6-6.8 0-4.7 3-11.7 6-11.7s6 7 6 11.7c0 3.8-2.4 6.8-6 6.8z" fill="var(--disc)"/><path d="M20.5 25c-3 0-5-2.6-5-5.8 0-4.2 2.5-10.7 5-10.7s5 6.5 5 10.7c0 3.2-2 5.8-5 5.8z" fill="#fff"/></symbol><symbol id="alg-So" viewBox="0 0 32 32"><path d="M8 24c-1.5-6 1-13.5 7-17.5 5-3.3 10.5-1.5 11.5 1.5.3 1-1.5 1.8-2.3 2.8C21 15.5 17.5 21 12 24.3c-1.5.9-3.2.8-4-.3z" fill="#fff"/><circle cx="11.5" cy="20.5" r="2.0" fill="var(--disc)"/><circle cx="15.2" cy="16.0" r="2.0" fill="var(--disc)"/><circle cx="19.0" cy="11.6" r="2.0" fill="var(--disc)"/></symbol><symbol id="alg-D" viewBox="0 0 32 32"><path d="M9.4 4.6h5.4v4c0 1.6 2.8 3 2.8 6.2v10.9c0 1.1-.8 1.8-1.8 1.8H8.4c-1 0-1.8-.7-1.8-1.8V14.8c0-3.2 2.8-4.6 2.8-6.2z" fill="#fff"/><path d="M9.4 6.7h5.4v1.2H9.4zM6.6 17h11v4.6h-11z" fill="var(--disc)"/><path d="M20 16.6h6.2l-.7 9.8c-.1.7-.5 1.1-1.2 1.1h-2.4c-.7 0-1.1-.4-1.2-1.1z" fill="#fff"/></symbol><symbol id="alg-N" viewBox="0 0 32 32"><g transform="rotate(-20 16 16)"><path d="M16 7V3.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M7.6 13.6c0-4.2 3.7-7 8.4-7s8.4 2.8 8.4 7c0 .7-.5 1.1-1.2 1.1H8.8c-.7 0-1.2-.4-1.2-1.1z" fill="#fff"/><path d="M9.4 16.5h13.2c0 5.8-3.2 9.9-6.6 11.7-3.4-1.8-6.6-5.9-6.6-11.7z" fill="#fff"/></g></symbol><symbol id="alg-Su" viewBox="0 0 32 32"><polygon points="13.5,10.0 20.0,13.8 20.0,21.2 13.5,25.0 7.0,21.2 7.0,13.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><polygon points="20.5,7.3 25.0,9.9 25.0,15.1 20.5,17.7 16.0,15.1 16.0,9.9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="13.5" cy="17.5" r="2.2" fill="#fff"/></symbol></svg>
+<header class="hd"><a class="ic" href="index.html" data-al="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><a class="lo" href="index.html"><img src="../img/logo_DD_mustard.svg" alt="Delhi Darbar La Laguna"></a><button class="ic" id="lg"></button></header>
+<main class="col"><div class="top"><div><h1 data-t="menu"></h1><p>La Laguna</p><p class="w2" data-t="sub"></p></div></div><div class="tools"><label class="srch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg><input type="search" id="srch" enterkeyhint="search" autocomplete="off" spellcheck="false"></label><button type="button" class="alb" id="alb" aria-expanded="false" aria-controls="alw"><span id="alt"></span><i id="aln" aria-hidden="true" hidden></i></button></div><div id="alw"><div class="alp" id="alp" hidden><p class="alh" id="alh"></p><div class="alc" id="alc"></div></div><p class="alst" id="alst" aria-live="polite" hidden></p><p class="note alq" id="alq" hidden></p></div><p class="srn" id="srn" hidden></p>
+<nav class="cats" id="cats"></nav><div id="list"></div>
+<section class="pts"><div><h2 data-t="ph"></h2><p data-t="pp"></p><a class="u" href="points.html?from=menu" data-t="pa"></a></div></section></main>
+<nav class="bar one" id="bar" aria-live="polite"></nav><dialog id="dlg"><div class="sh" id="sheet"></div></dialog><p class="toast" id="toast" role="status"></p>
+<script>window.DD={"h": {"id": "la-laguna", "n": "La Laguna", "s": "Calle Herradores 73", "p": "+34 822 70 11 57", "o": 780, "c": 1380, "a": {"en": ["Calle Herradores 73, C.C. Casa Miti", "38202 San Cristóbal de La Laguna"], "es": ["Calle Herradores 73, C.C. Casa Miti", "38202 San Cristóbal de La Laguna"]}}, "m": {"en": {"secs": [{"k": "aperitivo", "t": "Appetizers", "i": [{"n": "Papadum with dips", "d": "Two crisp wafers with onion, mint and mango chutney", "p": "3,00", "a": ["G", "D", "Su"], "g": "papadum-with-dips"}, {"n": "Papdi Chaat", "d": "Crunchy wheat cracker, chickpeas, yogurt and tamarind", "p": "4,75", "a": ["G", "D"], "g": "papdi-chaat"}]}, {"k": "starters", "t": "Starters", "i": [{"n": "Vegetable Samosa", "d": "Triangular pastry filled with potatoes and peas", "p": "4,95", "a": ["G"], "g": "vegetable-samosa"}, {"n": "Meat Samosa", "d": "Filled with meat and peas, golden fried", "p": "5,80", "a": ["G"], "g": "meat-samosa"}, {"n": "Samosa Chaat", "d": "Covered with chickpeas, yogurt, mint and tamarind", "p": "4,95", "a": ["G", "D"], "g": "samosa-chaat"}, {"n": "Aloo Tikki", "d": "Spiced potato patties, crisp outside, soft in the middle", "p": "4,95", "a": [], "g": "aloo-tikki"}, {"n": "Onion Bhaji", "d": "Onion balls in a lightly spiced, fragrant chickpea batter", "p": "4,85", "a": [], "g": "onion-bhaji"}, {"n": "Vegetable Pakora", "d": "Sliced vegetables wrapped in batter and deep fried", "p": "4,95", "a": [], "g": "vegetable-pakora"}, {"n": "Chicken Pakora", "d": "Marinated chicken pieces in batter, golden fried", "p": "5,80", "a": [], "g": "chicken-pakora"}, {"n": "Chicken Tikka", "d": "Boneless, marinated in spiced yogurt, cooked in the tandoor", "p": "6,25", "a": ["D"], "g": "chicken-tikka"}, {"n": "Sheekh Kebab", "d": "Minced chicken and lamb, ginger and coriander, on skewers", "p": "5,95", "a": [], "g": "sheekh-kebab"}, {"n": "King Prawn Pakora", "d": "Marinated king prawns in batter, fried until golden", "p": "7,25", "a": ["C"], "g": "king-prawn-pakora"}, {"n": "Lemon King Prawns", "d": "Grilled and cooked with garlic and lemon", "p": "7,50", "a": ["C"], "g": "lemon-king-prawns"}, {"n": "Delhi Darbar Special", "d": "Bhaji, pakoras, samosas, chicken tikka and sheekh kebab", "p": "15,95", "a": ["G", "D"], "g": "delhi-darbar-special"}]}, {"k": "curries", "t": "Curries", "i": []}, {"k": "specials", "t": "House specials", "i": [{"n": "Butter Chicken", "d": "Famous worldwide, a smooth gravy of tomatoes and butter", "p": "14,95", "a": ["D", "N"], "g": "butter-chicken"}, {"n": "Mango Chicken", "d": "Mango pulp in a traditional curry sauce", "p": "13,95", "a": [], "g": "mango-chicken"}, {"n": "Chilli Chicken", "d": "Crispy, sweet, spicy and slightly sour, with bell peppers", "p": "14,95", "a": ["G", "So"], "g": "chilli-chicken"}, {"n": "Tawa Masala", "d": "Marinated chicken with minced meat, in an exotic sauce", "p": "14,95", "a": ["D"], "g": "tawa-masala"}, {"n": "Chicken Kali Mirch", "d": "Crushed black pepper in a creamy sauce", "p": "14,95", "a": ["D", "N"], "g": "chicken-kali-mirch"}, {"n": "Lamb Methi", "d": "Tender pieces of lamb with fenugreek leaves and herbs", "p": "15,50", "a": [], "g": "lamb-methi"}]}, {"k": "veg", "t": "Vegetarian", "i": [{"n": "Aubergine Bhaji", "d": "Aubergines from the tandoor, peeled, in a curry base", "p": "10,75", "a": [], "g": "aubergine-bhaji"}, {"n": "Chana Masala", "d": "Chickpeas with chopped onion, tomato and chaat masala", "p": "10,75", "a": [], "g": "chana-masala"}, {"n": "Tadka Daal", "d": "Split pigeon peas with onion, cumin, ginger and garlic", "p": "10,75", "a": [], "g": "tadka-daal"}, {"n": "Aloo Gobi", "d": "Potato and cauliflower curry in a semi dry sauce", "p": "10,75", "a": [], "g": "aloo-gobi"}, {"n": "Daal Makhni", "d": "Black urad beans in a buttery tomato sauce", "p": "10,75", "a": ["D"], "g": "daal-makhni"}, {"n": "Palak Paneer", "d": "Indian cottage cheese in a smooth spinach sauce", "p": "12,75", "a": ["D"], "g": "palak-paneer"}, {"n": "Malai Kofta", "d": "Indian cheese balls simmered in a cashew cream sauce", "p": "14,95", "a": ["D", "N"], "g": "malai-kofta"}, {"n": "Butter Paneer", "d": "Rich and creamy, with butter, onions and tomatoes", "p": "14,95", "a": ["D", "N"], "g": "butter-paneer"}]}, {"k": "biryani", "t": "Biryanis", "i": [{"n": "Chicken Tikka Biryani", "d": "", "p": "15,95", "a": ["D"], "g": "chicken-tikka-biryani"}, {"n": "Lamb Biryani", "d": "", "p": "17,25", "a": ["D"], "g": "lamb-biryani"}, {"n": "King Prawn Biryani", "d": "", "p": "17,25", "a": ["C", "D"], "g": "king-prawn-biryani"}, {"n": "Vegetable Biryani", "d": "", "p": "14,95", "a": ["D"], "g": "vegetable-biryani"}], "note": "With curry sauce or raita. Spice level from Mild to Phall."}, {"k": "sizzlers", "t": "Sizzlers", "i": [{"n": "Chicken Tikka Sizzler", "d": "Cooked in the tandoor, served with lemon and onions", "p": "14,95", "a": ["D"], "g": "chicken-tikka-sizzler"}, {"n": "Lamb Tikka Sizzler", "d": "Marinated in spiced yogurt, with lemon and onions", "p": "16,95", "a": ["D"], "g": "lamb-tikka-sizzler"}, {"n": "Tandoori Mix Grill", "d": "Chicken tikka, lamb tikka, sheekh kebab, chicken leg and king prawns", "p": "19,25", "a": ["C", "D"], "g": "tandoori-mix-grill"}], "note": "With one of our curry sauces", "sauce": "4,50"}, {"k": "breads", "t": "Naan and roti", "i": [{"n": "Plain Naan", "d": "", "p": "4,25", "a": ["G", "D"], "g": "plain-naan"}, {"n": "Garlic Naan", "d": "", "p": "4,50", "a": ["G", "D"], "g": "garlic-naan"}, {"n": "Butter Naan", "d": "", "p": "4,50", "a": ["G", "D"], "g": "butter-naan"}, {"n": "Cheese Naan", "d": "", "p": "4,95", "a": ["G", "D"], "g": "cheese-naan"}, {"n": "Peshwari Naan", "d": "Coconut, sultanas and almonds", "p": "4,95", "a": ["G", "D", "N"], "g": "peshwari-naan"}, {"n": "Garlic Cheese Naan", "d": "", "p": "5,25", "a": ["G", "D"], "g": "garlic-cheese-naan"}, {"n": "Cheese Chilli Naan", "d": "", "p": "5,25", "a": ["G", "D"], "g": "cheese-chilli-naan"}, {"n": "Tandoori Roti", "d": "Wholemeal bread from the tandoor", "p": "3,15", "a": ["G", "D"], "g": "tandoori-roti"}, {"n": "Chapati", "d": "Thin bread cooked on the pan", "p": "3,15", "a": ["G", "D"], "g": "chapati"}], "note": "All contain gluten and dairy"}, {"k": "rice", "t": "Rice", "i": [{"n": "Plain Rice", "d": "", "p": "4,50", "a": [], "g": "plain-rice"}, {"n": "Pilau Rice", "d": "", "p": "4,95", "a": [], "g": "pilau-rice"}, {"n": "Coconut Rice", "d": "", "p": "5,75", "a": [], "g": "coconut-rice"}, {"n": "Garlic Rice", "d": "", "p": "5,75", "a": [], "g": "garlic-rice"}, {"n": "Egg Rice", "d": "", "p": "5,95", "a": ["E"], "g": "egg-rice"}, {"n": "Mushroom Rice", "d": "", "p": "5,95", "a": [], "g": "mushroom-rice"}]}], "cur": {"t": "Curries", "steps": [{"h": "Choose your sauce", "i": [{"n": "Masala", "d": "Mild in flavour but dense, with cream and almonds", "p": "", "a": ["D", "N"], "g": "masala"}, {"n": "Korma", "d": "Mild curry of cream and grated coconut", "p": "", "a": ["D"], "g": "korma"}, {"n": "Classic Curry", "d": "Smooth sauce of tomatoes and red onions, with coriander", "p": "", "a": [], "g": "classic-curry"}, {"n": "Rogan Josh", "d": "Aromatic, from Kashmir, with ginger and a touch of cream", "p": "", "a": ["D"], "g": "rogan-josh"}, {"n": "Pathia", "d": "Old Parsi recipe, sweet and sour with mango and coconut", "p": "", "a": ["D"], "g": "pathia"}, {"n": "Karahi", "d": "Browned in a cast iron pan with tomato, onion and cumin", "p": "", "a": ["D"], "g": "karahi"}, {"n": "Badami Pasanda", "d": "Cooked in spiced yogurt, flavoured with toasted almonds", "p": "", "a": ["D", "N"], "g": "badami-pasanda"}, {"n": "Bhuna", "d": "Roasted red and green peppers, onion and fenugreek leaves", "p": "", "a": [], "g": "bhuna"}, {"n": "Jalfrezi", "d": "Thick and full of flavour, with peppers, ginger and garlic", "p": "", "a": [], "g": "jalfrezi"}]}, {"h": "Choose your main ingredient", "i": [{"n": "Chicken", "d": "", "p": "12,95", "a": []}, {"n": "Chicken Tikka", "d": "", "p": "13,95", "a": ["D"]}, {"n": "Lamb", "d": "", "p": "14,95", "a": []}, {"n": "King Prawns", "d": "", "p": "15,95", "a": ["C"]}, {"n": "Paneer", "d": "", "p": "13,50", "a": ["D"]}, {"n": "Soy Meat", "d": "", "p": "14,25", "a": ["So"]}, {"n": "Vegetables", "d": "", "p": "12,50", "a": []}]}, {"h": "Choose your spice level", "i": [{"n": "Mild", "d": "not spicy", "p": "", "a": []}, {"n": "Medium", "d": "medium spicy", "p": "", "a": []}, {"n": "Madras", "d": "spicy", "p": "", "a": []}, {"n": "Vindaloo", "d": "very spicy", "p": "", "a": []}, {"n": "Phall", "d": "the hottest", "p": "", "a": []}]}]}, "fine": {"leg": [["G", "Gluten"], ["C", "Crustaceans"], ["E", "Eggs"], ["So", "Soya"], ["D", "Dairy"], ["N", "Nuts"], ["Su", "Sulphites"]], "p": ["If you have an allergy or intolerance, please ask our staff before ordering.", "Prices include IGIC"]}}, "es": {"secs": [{"k": "aperitivo", "t": "Aperitivo", "i": [{"n": "Papadum con salsas", "d": "Dos obleas crujientes con cebolla, menta y chutney de mango", "p": "3,00", "a": ["G", "D", "Su"], "g": "papadum-with-dips"}, {"n": "Papdi Chaat", "d": "Galleta de trigo crujiente, garbanzos, yogur y tamarindo", "p": "4,75", "a": ["G", "D"], "g": "papdi-chaat"}]}, {"k": "starters", "t": "Entrantes", "i": [{"n": "Samosa de verduras", "d": "Masa triangular rellena de papas y guisantes", "p": "4,95", "a": ["G"], "g": "vegetable-samosa"}, {"n": "Samosa de carne", "d": "Rellena de carne y guisantes, frita hasta dorarse", "p": "5,80", "a": ["G"], "g": "meat-samosa"}, {"n": "Samosa Chaat", "d": "Cubierta de garbanzos, con yogur, menta y tamarindo", "p": "4,95", "a": ["G", "D"], "g": "samosa-chaat"}, {"n": "Aloo Tikki", "d": "Tortitas de papa especiadas, crujientes por fuera", "p": "4,95", "a": [], "g": "aloo-tikki"}, {"n": "Bhaji de cebolla", "d": "Bolas de cebolla en masa fragante de garbanzo", "p": "4,85", "a": [], "g": "onion-bhaji"}, {"n": "Pakora de verduras", "d": "Verduras en rodajas, envueltas en masa y fritas", "p": "4,95", "a": [], "g": "vegetable-pakora"}, {"n": "Pakora de pollo", "d": "Trozos de pollo marinados, rebozados y fritos", "p": "5,80", "a": [], "g": "chicken-pakora"}, {"n": "Pollo tikka", "d": "Trozos sin hueso, marinados en yogur especiado, al tandoor", "p": "6,25", "a": ["D"], "g": "chicken-tikka"}, {"n": "Sheekh Kebab", "d": "Pollo y cordero picados con jengibre y cilantro, en brocheta", "p": "5,95", "a": [], "g": "sheekh-kebab"}, {"n": "Pakora de langostinos", "d": "Langostinos marinados y rebozados, fritos hasta dorarse", "p": "7,25", "a": ["C"], "g": "king-prawn-pakora"}, {"n": "Langostinos al limón", "d": "A la plancha, cocinados con ajo y limón", "p": "7,50", "a": ["C"], "g": "lemon-king-prawns"}, {"n": "Delhi Darbar Especial", "d": "Bhaji, pakoras, samosas, pollo tikka y sheekh kebab", "p": "15,95", "a": ["G", "D"], "g": "delhi-darbar-special"}]}, {"k": "curries", "t": "Currys", "i": []}, {"k": "specials", "t": "Especialidades de la casa", "i": [{"n": "Pollo a la mantequilla", "d": "Famoso en todo el mundo, en salsa de tomate y mantequilla", "p": "14,95", "a": ["D", "N"], "g": "butter-chicken"}, {"n": "Pollo al mango", "d": "Pulpa de mango en una salsa de curry tradicional", "p": "13,95", "a": [], "g": "mango-chicken"}, {"n": "Pollo al chile", "d": "Crujiente, dulce, picante y algo ácido, con pimientos", "p": "14,95", "a": ["G", "So"], "g": "chilli-chicken"}, {"n": "Tawa Masala", "d": "Pollo marinado con carne picada, en salsa exótica", "p": "14,95", "a": ["D"], "g": "tawa-masala"}, {"n": "Pollo kali mirch", "d": "Pimienta negra machacada en una salsa cremosa", "p": "14,95", "a": ["D", "N"], "g": "chicken-kali-mirch"}, {"n": "Cordero methi", "d": "Tiernos trozos de cordero con hojas de fenogreco y hierbas", "p": "15,50", "a": [], "g": "lamb-methi"}]}, {"k": "veg", "t": "Vegetarianos", "i": [{"n": "Bhaji de berenjena", "d": "Berenjenas del tandoor, peladas, en base de curry", "p": "10,75", "a": [], "g": "aubergine-bhaji"}, {"n": "Chana Masala", "d": "Garbanzos con cebolla picada, tomate y chaat masala", "p": "10,75", "a": [], "g": "chana-masala"}, {"n": "Tadka Daal", "d": "Legumbre amarilla con cebolla, comino, jengibre y ajo", "p": "10,75", "a": [], "g": "tadka-daal"}, {"n": "Aloo Gobi", "d": "Curry de papas y coliflor, servido en salsa semiseca", "p": "10,75", "a": [], "g": "aloo-gobi"}, {"n": "Daal Makhni", "d": "Legumbre negra en salsa de tomate y mantequilla", "p": "10,75", "a": ["D"], "g": "daal-makhni"}, {"n": "Palak Paneer", "d": "Queso fresco indio en una salsa suave de espinacas", "p": "12,75", "a": ["D"], "g": "palak-paneer"}, {"n": "Malai Kofta", "d": "Bolas de queso indio, a fuego lento en anacardos y nata", "p": "14,95", "a": ["D", "N"], "g": "malai-kofta"}, {"n": "Paneer a la mantequilla", "d": "Rico y cremoso, con mantequilla, cebolla y tomate", "p": "14,95", "a": ["D", "N"], "g": "butter-paneer"}]}, {"k": "biryani", "t": "Biryanis", "i": [{"n": "Biryani de pollo tikka", "d": "", "p": "15,95", "a": ["D"], "g": "chicken-tikka-biryani"}, {"n": "Biryani de cordero", "d": "", "p": "17,25", "a": ["D"], "g": "lamb-biryani"}, {"n": "Biryani de langostinos", "d": "", "p": "17,25", "a": ["C", "D"], "g": "king-prawn-biryani"}, {"n": "Biryani de verduras", "d": "", "p": "14,95", "a": ["D"], "g": "vegetable-biryani"}], "note": "Con salsa de curry o raita. Picante de Suave a Phall."}, {"k": "sizzlers", "t": "Sizzlers", "i": [{"n": "Sizzler de pollo tikka", "d": "Cocinado al tandoor, servido con limón y cebollas", "p": "14,95", "a": ["D"], "g": "chicken-tikka-sizzler"}, {"n": "Sizzler de cordero tikka", "d": "Marinado en yogur especiado, con limón y cebollas", "p": "16,95", "a": ["D"], "g": "lamb-tikka-sizzler"}, {"n": "Parrillada tandoori", "d": "Pollo tikka, cordero tikka, sheekh kebab, muslo de pollo y langostinos", "p": "19,25", "a": ["C", "D"], "g": "tandoori-mix-grill"}], "note": "Con una de nuestras salsas de curry", "sauce": "4,50"}, {"k": "breads", "t": "Naan y roti", "i": [{"n": "Naan simple", "d": "", "p": "4,25", "a": ["G", "D"], "g": "plain-naan"}, {"n": "Naan con ajo", "d": "", "p": "4,50", "a": ["G", "D"], "g": "garlic-naan"}, {"n": "Naan con mantequilla", "d": "", "p": "4,50", "a": ["G", "D"], "g": "butter-naan"}, {"n": "Naan con queso", "d": "", "p": "4,95", "a": ["G", "D"], "g": "cheese-naan"}, {"n": "Peshwari Naan", "d": "Coco, sultanas y almendras", "p": "4,95", "a": ["G", "D", "N"], "g": "peshwari-naan"}, {"n": "Naan con queso y ajo", "d": "", "p": "5,25", "a": ["G", "D"], "g": "garlic-cheese-naan"}, {"n": "Naan con chile y queso", "d": "", "p": "5,25", "a": ["G", "D"], "g": "cheese-chilli-naan"}, {"n": "Tandoori Roti", "d": "Pan integral cocinado en el tandoor", "p": "3,15", "a": ["G", "D"], "g": "tandoori-roti"}, {"n": "Chapati", "d": "Pan fino hecho en sartén", "p": "3,15", "a": ["G", "D"], "g": "chapati"}], "note": "Todos llevan gluten y lácteos"}, {"k": "rice", "t": "Arroces", "i": [{"n": "Arroz blanco", "d": "", "p": "4,50", "a": [], "g": "plain-rice"}, {"n": "Arroz pilau", "d": "", "p": "4,95", "a": [], "g": "pilau-rice"}, {"n": "Arroz con coco", "d": "", "p": "5,75", "a": [], "g": "coconut-rice"}, {"n": "Arroz con ajo", "d": "", "p": "5,75", "a": [], "g": "garlic-rice"}, {"n": "Arroz con huevo", "d": "", "p": "5,95", "a": ["E"], "g": "egg-rice"}, {"n": "Arroz con champiñones", "d": "", "p": "5,95", "a": [], "g": "mushroom-rice"}]}], "cur": {"t": "Currys", "steps": [{"h": "Elige tu salsa", "i": [{"n": "Masala", "d": "De sabor suave pero denso, con nata y almendras", "p": "", "a": ["D", "N"], "g": "masala"}, {"n": "Korma", "d": "Curry suave a base de nata y coco rallado", "p": "", "a": ["D"], "g": "korma"}, {"n": "Curry clásico", "d": "Tomate y cebolla roja en una salsa suave, con cilantro", "p": "", "a": [], "g": "classic-curry"}, {"n": "Rogan Josh", "d": "Aromático, de Cachemira, con jengibre y un toque de nata", "p": "", "a": ["D"], "g": "rogan-josh"}, {"n": "Pathia", "d": "Antigua receta parsi, agridulce, con mango y coco", "p": "", "a": ["D"], "g": "pathia"}, {"n": "Karahi", "d": "Dorado en sartén de hierro con tomate, cebolla y comino", "p": "", "a": ["D"], "g": "karahi"}, {"n": "Badami Pasanda", "d": "En yogur especiado, aromatizado con almendras tostadas", "p": "", "a": ["D", "N"], "g": "badami-pasanda"}, {"n": "Bhuna", "d": "Pimientos rojos y verdes asados, cebolla y fenogreco", "p": "", "a": [], "g": "bhuna"}, {"n": "Jalfrezi", "d": "Salsa espesa de gran sabor, con pimientos, jengibre y ajo", "p": "", "a": [], "g": "jalfrezi"}]}, {"h": "Elige tu ingrediente", "i": [{"n": "Pollo", "d": "", "p": "12,95", "a": []}, {"n": "Pollo tikka", "d": "", "p": "13,95", "a": ["D"]}, {"n": "Cordero", "d": "", "p": "14,95", "a": []}, {"n": "Langostinos", "d": "", "p": "15,95", "a": ["C"]}, {"n": "Paneer", "d": "", "p": "13,50", "a": ["D"]}, {"n": "Carne de soja", "d": "", "p": "14,25", "a": ["So"]}, {"n": "Verduras", "d": "", "p": "12,50", "a": []}]}, {"h": "Elige tu nivel de picante", "i": [{"n": "Suave", "d": "sin picante", "p": "", "a": []}, {"n": "Medio", "d": "picante moderado", "p": "", "a": []}, {"n": "Madras", "d": "picante", "p": "", "a": []}, {"n": "Vindaloo", "d": "muy picante", "p": "", "a": []}, {"n": "Phall", "d": "máximo picante", "p": "", "a": []}]}]}, "fine": {"leg": [["G", "Gluten"], ["C", "Crustáceos"], ["E", "Huevos"], ["So", "Soja"], ["D", "Lácteos"], ["N", "Frutos de cáscara"], ["Su", "Sulfitos"]], "p": ["Si tienes alguna alergia o intolerancia, pregunta a nuestro personal antes de pedir.", "Precios con IGIC incluido"]}}}, "p": {"on": false}};function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+function getL(){try{return localStorage.ddl||'en'}catch(e){return'en'}}function putL(l){try{localStorage.ddl=l}catch(e){}}
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+// the store's clock, whatever the phone's time zone
+function clock(){var p={};new Intl.DateTimeFormat('en-GB',{timeZone:'Atlantic/Canary',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});return{d:p.year+'-'+p.month+'-'+p.day,m:p.hour*60+ +p.minute}}
+function day(n){var a=clock().d.split('-');return iso(new Date(+a[0],a[1]-1,+a[2]+n,12))}
+function longday(v,L){var p=v.split('-');return new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString(L=='es'?'es-ES':'en-GB',{weekday:'long',day:'numeric',month:'long'}).replace(',','').replace(/(\d+) (de )?/,function(_,a,b){return a+' '+(b?'de ':'')})}
+// names of houses and days never split over two lines
+function tied(n){return n.replace(/^(Costa|Santa|La) /,'$1 ').replace(/ de (la )?/,function(_,b){return' de '+(b?'la ':'')})}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+// half hours of one day, as Bhaart: first 30 minutes after opening, last at closing, today not before 30 minutes from now
+function slots(h,v){var o=[],n=clock(),m=v==n.d?n.m+30:0;for(var x=h.o+30;x<=h.c;x+=30)if(x>=m)o.push(x);return o}
+// a Spanish number in nine digits, with or without +34, or a foreign one with its prefix
+function tel(v){v=v.trim();if(!/^\+?[\d\s().-]+$/.test(v))return false;var d=v.replace(/\D/g,'');if(/^(\+|00)/.test(v)){d=d.replace(/^00/,'');return d.slice(0,2)=='34'?/^34[6-9]\d{8}$/.test(d):d.length>7&&d.length<16}return/^[6-9]\d{8}$/.test(d)}
+function mailOk(v){return/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())}
+function dishes(id){try{return JSON.parse(sessionStorage['ddc-'+id]||'[]').reduce(function(a,c){return a+c.q},0)}catch(e){return 0}}
+// errors sit under their own field; the first one is brought into view
+function bad(el,msg){el.classList.add('bad');var p=document.createElement('span');p.className='fe';p.textContent=msg;var g=el.querySelector('legend');if(g&&el.classList.contains('st'))g.after(p);else el.appendChild(p);var i=el.querySelector('input,textarea');if(i){i.setAttribute('aria-invalid','true');if(i.id){p.id='fe-'+i.id;i.setAttribute('aria-describedby',p.id)}}}
+function good(el){el.classList.remove('bad');var p=el.querySelector('.fe');if(p)p.remove();var i=el.querySelector('[aria-invalid]');if(i){i.removeAttribute('aria-invalid');i.removeAttribute('aria-describedby')}}
+function wipe(r){[].forEach.call(r.querySelectorAll('.bad'),good)}
+function lead(r){var b=r.querySelector('.bad');if(!b)return;b.scrollIntoView({block:'center',behavior:STILL?'auto':'smooth'});var i=b.querySelector('input,textarea,button');if(i)i.focus({preventScroll:true})}
+// a name that is on both pages moves from one to the other
+function came(){var a=window.navigation&&navigation.activation;return a&&a.from&&a.from.url||''}
+function ptm(){var p=window.DD&&DD.p;return p&&p.on&&p.min_eur>0?p.min_eur.toFixed(2).replace('.',',')+'\u00a0€':''}
+function unmorph(){[].forEach.call(document.querySelectorAll('[style*="view-transition-name"]'),function(e){if(/^(word|name)$/.test(e.style.viewTransitionName))e.style.viewTransitionName=''})}
+addEventListener('pageshow',function(e){if(e.persisted&&!window.VT)unmorph()});
+
+var STILL=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.documentElement.classList.add('js');
+function reveal(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}})},{rootMargin:'0px 0px -7% 0px'});document.querySelectorAll('.rv:not(.seen)').forEach(function(e){io.observe(e)})}
+var toastT;function toast(s){var t=document.getElementById('toast');t.textContent=s;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove('on')},3200)}
+
+(function(){
+var h=DD.h,L=getL(),cart=[],$=function(i){return document.getElementById(i)},KEY='ddc-'+h.id;
+try{cart=JSON.parse(sessionStorage[KEY]||'[]')}catch(e){}
+var T={en:{back:'Back',menu:'Menu',sub:'Order for collection or delivery.',ph:'Points',pp:'Earn points on every order. Swap them for offers.',pa:'How it works',yo:'Your order',em:'Add a dish to start your order.',to:'Total',ch:'Continue',add:'Add',mi:'Main ingredient',from:'from',cw:'With ',sr0:['Spice level from ',' to ','.'],addO:'Add to order',tw:'with',no:'No sauce',cs:'Curry sauce',ra:'Raita',wi:'With',sp:'Spice level',cl:'Close',less:'One less',sr:'Search the menu',sq:'Search',al:'Allergies',alh:'Hide dishes that contain',alS:'Hiding dishes with {a}. Showing {n} of {t}.',or:' or ',alx:'Show all dishes',al0:'Every dish here contains one of these. Ask us when you order.',alk:' chosen',alk1:' chosen',srn:'No dish matches. Try another word.',more:'One more',how:'Collection or delivery',co:'Collection',de:'Delivery',when:'When',asap:'As soon as possible',sch:'Schedule',d:'Date',ti:'Time',shut:'We are closed now. Choose a day and a time.',none:'No more times today. Please choose another date.',nm:'Your name',te:'Phone',em2:'Email',st:'Street',no2:'Number',fl:'Floor, door',pc:'Postcode',nt:'Allergies or requests (optional)',nte:'Nut allergy, mild please',pay:'Payment',cash:'Cash',card:'Card at the door',counter:'You pay at the restaurant.',payw:'Choose collection or delivery first.',tc:'Spice level ',book:'Book a table',eH:'Choose collection or delivery.',eW:'Choose when you want it.',eT:'Choose a time.',eD:'Choose another date.',eN:'Add your name.',eE:'Enter a valid email.',eS:'Add your street and number.',eP:'Enter a valid postcode.',eP2:'We do not deliver to this postcode.',last:'No more orders today. Choose another day.',key:'Allergen key',ak:'Allergens',ntl:'Your note',sau:['With ',' sauce'],eO:'Choose one.',pv:'We use your details to manage your order.',pl:'Privacy policy',pt:'The live site opens this page here.',alq:'Any allergy or intolerance? Call us before ordering on ',cr:'Restaurant',cl2:'Any change? Call us on ',to2:'Deliver to',tip:'Tip (optional)',notip:'No tip',go:'Place order',ephone:'Enter a valid phone number. For a foreign number, add the country code.',s1:['Collection at ','Delivery from '],s2:', as soon as possible',at:' at ',s3:', for ',done:'Thank you',ok:'We have your order. Keep this reference.',smp:'Sample reference. This is a rough and nothing was sent.',home:'Back to ',one:' item',many:' items',nod:'That dish is not on this menu.',wt:['Naan or rice to go with it','Naan to go with it','Rice to go with it']},
+es:{back:'Volver',menu:'Carta',sub:'Pide para recoger o a domicilio.',ph:'Puntos',pp:'Suma puntos con cada pedido. Cámbialos por ofertas.',pa:'Cómo funciona',yo:'Tu pedido',em:'Añade un plato para pedir.',to:'Total',ch:'Continuar',add:'Añadir',mi:'Ingrediente principal',from:'desde',cw:'Con ',sr0:['Picante de ',' a ','.'],addO:'Añadir al pedido',tw:'con',no:'Sin salsa',cs:'Salsa de curry',ra:'Raita',wi:'Con',sp:'Nivel de picante',cl:'Cerrar',less:'Uno menos',sr:'Buscar en la carta',sq:'Buscar',al:'Alergias',alh:'Ocultar los platos que llevan',alS:'Ocultamos los platos con {a}. Se muestran {n} de {t}.',or:' o ',alx:'Ver todos los platos',al0:'Todos los platos llevan alguno de estos. Pregúntanos al pedir.',alk:' elegidas',alk1:' elegida',srn:'Ningún plato coincide. Prueba otra palabra.',more:'Uno más',how:'¿Cómo lo quieres?',co:'Para recoger',de:'A domicilio',when:'Cuándo',asap:'Lo antes posible',sch:'Programar',d:'Fecha',ti:'Hora',shut:'Ahora estamos cerrados. Elige día y hora.',none:'Hoy no quedan horas. Elige otra fecha.',nm:'Tu nombre',te:'Teléfono',em2:'Correo',st:'Calle',no2:'Número',fl:'Piso, puerta',pc:'Código postal',nt:'Alergias o peticiones (opcional)',nte:'Alergia a frutos secos, poco picante',pay:'Pago',cash:'Efectivo',card:'Tarjeta al repartidor',counter:'Pagas en el restaurante.',payw:'Elige antes si es para recoger o a domicilio.',tc:'Picante ',book:'Reservar mesa',eH:'Elige si es para recoger o a domicilio.',eW:'Elige cuándo lo quieres.',eT:'Elige una hora.',eD:'Elige otra fecha.',eN:'Escribe tu nombre.',eE:'Introduce un correo válido.',eS:'Añade tu calle y número.',eP:'Introduce un código postal válido.',eP2:'No entregamos en este código postal.',last:'Hoy ya no aceptamos más pedidos. Elige otro día.',key:'Leyenda de alérgenos',ak:'Alérgenos',ntl:'Tu nota',sau:['Con salsa ',''],eO:'Elige una opción.',pv:'Usamos tus datos para gestionar tu pedido.',pl:'Política de privacidad',pt:'La web real abre aquí esta página.',alq:'¿Alguna alergia o intolerancia? Llámanos antes de pedir al ',cr:'Restaurante',cl2:'¿Algún cambio? Llámanos al ',to2:'Entregar en',tip:'Propina (opcional)',notip:'Sin propina',go:'Hacer pedido',ephone:'Introduce un número de teléfono válido. Si no es español, añade el prefijo del país.',s1:['Para recoger en ','A domicilio desde '],s2:', lo antes posible',at:' a las ',s3:', para ',done:'Gracias',ok:'Tenemos tu pedido. Guarda esta referencia.',smp:'Referencia de ejemplo. Es un boceto y no se ha enviado nada.',home:'Volver a ',one:' producto',many:' productos',nod:'Ese plato no está en esta carta.',wt:['Naan o arroz para acompañar','Naan para acompañar','Arroz para acompañar']}};
+function t(k){return T[L][k]}function num(p){return Math.round(parseFloat(p.replace(',','.'))*100)}function eur(c){return(c/100).toFixed(2).replace('.',',')+'\u00a0€'}function call(){return'<a class="tl" href="tel:'+h.p.replace(/ /g,'')+'">'+h.p+'</a>'}function M(){return DD.m[L]}
+function alg(a){return!(a||[]).length?'':' <span class="as">'+a.map(function(x){return'<i class="alg alg-'+x+'"><svg aria-hidden="true"><use href="#alg-'+x+'"/></svg><span class="vh">'+esc((M().fine.leg.find(function(l){return l[0]==x})||['',x])[1])+'</span></i>'}).join('')+'</span>'}
+function sec(k){return M().secs.find(function(s){return s.k==k})}function step(i){return M().cur.steps[i].i}
+var X='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',PLUS='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg>',MINUS='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12"/></svg>';
+function radio(name,list,sel,price){return list.map(function(x,i){return'<label class="ch"'+(nope(x.a)?' hidden':'')+'><input type="radio" name="'+name+'" value="'+i+'"'+(sel===i?' checked':'')+'><span><b>'+esc(x.n)+'</b>'+alg(x.a)+(x.d?'<small>'+esc(x.d)+'</small>':'')+'</span>'+(price&&x.p?'<em>'+x.p+'</em>':'')+'</label>'}).join('')}
+// a cart line keeps only ids, so it follows the language
+function hot(i){var n=step(2)[i].n;return i<2?n.toLowerCase():n}
+function ln(c){var o={x:[]};if(c.k=='cur'){o.n=step(0)[c.i].n+' '+t('tw')+' '+step(1)[c.o[0]].n.toLowerCase();o.x=[t('tc')+hot(c.o[1])];o.p=num(step(1)[c.o[0]].p)}else{var s=sec(c.k),it=s.i[c.i];o.n=it.n;o.p=num(it.p);if(c.k=='biryani')o.x=[[t('cs'),t('ra')][c.o[0]],t('tc')+hot(c.o[1])];if(c.k=='specials')o.x=[t('tc')+hot(c.o[0])];if(c.k=='sizzlers'&&c.o[0]>0){o.x=[t('sau')[0]+step(0)[c.o[0]-1].n+t('sau')[1]];o.p+=num(s.sauce)}}return o}
+function key(c){return c.k+c.i+(c.o||[]).join()}
+function save(){try{sessionStorage[KEY]=JSON.stringify(cart)}catch(e){}}
+function put(c){var f=cart.find(function(x){return key(x)==key(c)});f?f.q++:(c.q=1,cart.push(c));save();paint()}
+function total(){return cart.reduce(function(a,c){return a+ln(c).p*c.q},0)}
+function count(){return cart.reduce(function(a,c){return a+c.q},0)}
+function paint(){var n=count();$('bar').className='bar '+(n?'one':'emp');$('bar').innerHTML=n?'<button class="btn fill tot" data-open="cart" aria-label="'+t('yo')+', '+n+t(n>1?'many':'one')+', '+eur(total())+'"><span>'+t('yo')+'<span class="nb" aria-hidden="true">'+n+'</span></span><span aria-hidden="true">'+eur(total())+'</span></button>':'<p class="e">'+t('em')+'</p><a class="btn line" href="book.html">'+t('book')+'</a>';
+document.querySelectorAll('.add').forEach(function(b){var q=cart.filter(function(c){return c.k==b.dataset.k&&c.i==b.dataset.i}).reduce(function(a,c){return a+c.q},0),i=b.querySelector('i');b.classList.toggle('on',q>0);i.innerHTML=q||PLUS;var c=b.parentNode;if(!c.classList.contains('ctl'))return;c.classList.toggle('held',q>0);var m=c.querySelector('.dec'),p=c.querySelector('.pr');if(p)p.classList.toggle('fb',!q&&(!!m||p.classList.contains('fb')));if(p){if(q)p.dataset.lt=pf(rowT(b.dataset.k,b.dataset.i));else delete p.dataset.lt}if(q&&!m){m=document.createElement('button');m.className='dec';m.dataset.k=b.dataset.k;m.dataset.i=b.dataset.i;m.innerHTML='<i>'+MINUS+'</i>';c.insertBefore(m,b)}if(m){if(q)m.setAttribute('aria-label',t('less')+' '+b.closest('.it').querySelector('h3').firstChild.nodeValue.trim());else m.remove()}});wpaint()}
+// what the guest touched stays where it was while the page changes around it
+function jump(d){var r=document.documentElement;r.style.scrollBehavior='auto';scrollBy({top:d,behavior:'instant'});requestAnimationFrame(function(){r.style.scrollBehavior=''})}
+function keepAt(get,fn){var y0=get();fn();var d=get()-y0;if(Math.abs(d)>.5)jump(d)}
+function zoneTop(){var t=0;document.querySelectorAll('.hd,.cats').forEach(function(e){var s=getComputedStyle(e);if(e.hidden||s.opacity=='0')return;var r=e.getBoundingClientRect(),pin=s.position=='fixed'||s.position=='sticky'&&Math.abs(r.top-parseFloat(s.top))<1.5;if(pin&&r.height&&r.bottom>0)t=Math.max(t,r.bottom)});return t}
+// naan and rice under a main dish: the row glides up into view, never pushing the dish name off the top
+function bring(el,hold){if(!el||el.hidden)return;var r=el.getBoundingClientRect(),D=zoneTop(),a=D+12,b=floor()-8,h=hold?hold.getBoundingClientRect().top-a:Infinity,d=r.bottom>b?Math.min(r.bottom-b,h,r.top-a):0;if(d>.5&&D)d=tuck(d,D,Math.min(h,r.top-a));if(d>.5)scrollBy({top:d,behavior:STILL?'auto':'smooth'})}
+// rough 16: after the glide no line rests in the soft fade under the tabs; it goes on under them, as long as the dish name stays in view
+function fade(e){var m=e&&getComputedStyle(e).boxShadow.match(/(-?[\d.]+)px (-?[\d.]+)px (-?[\d.]+)px (-?[\d.]+)px/);return m?Math.max(0,+m[2]+(+m[3])+(+m[4])):0}
+var CV;function inkof(n,q){CV=CV||document.createElement('canvas').getContext('2d');var s=getComputedStyle(n.parentElement);CV.font=s.fontStyle+' '+s.fontWeight+' '+s.fontSize+' '+s.fontFamily;var m=CV.measureText(n.data.trim());return m.fontBoundingBoxAscent==null?[q.top,q.bottom]:[q.top+m.fontBoundingBoxAscent-m.actualBoundingBoxAscent,q.top+m.fontBoundingBoxAscent+m.actualBoundingBoxDescent]}
+function inband(x,d,D,F){var w=document.createTreeWalker(x,NodeFilter.SHOW_TEXT),n,g=document.createRange();while(n=w.nextNode()){if(!n.data.trim())continue;g.selectNodeContents(n);var q=g.getClientRects();for(var i=0;i<q.length;i++){if(!q[i].height)continue;var k=inkof(n,q[i]);if(k[0]-d<D+F-1&&k[1]-d>D+1)return true}}return false}
+function tuck(d,D,lim){var F=fade(document.querySelector('.cats'));for(var k=0;k<4;k++){var e=0;document.querySelectorAll('main legend,main h2,main h3,main p').forEach(function(x){if(x.closest('.cats,.hd,#bar,dialog'))return;var r=x.getBoundingClientRect();if(r.height&&r.bottom-d>D+1&&(r.top-d<D-1||F&&r.top-d<D+F-1&&inband(x,d,D,F)))e=Math.max(e,r.bottom-d-D)});if(e<.5||d+e>lim)break;d+=e}return d}
+function floor(){var b=$('bar');return b?Math.min(innerHeight,b.getBoundingClientRect().top):innerHeight}
+// a naan or rice tapped half off the edge slides fully into its row, to a resting place of the row
+function showChip(b){var s=b.parentNode,q=s.getBoundingClientRect(),W=s.clientWidth,mx=s.scrollWidth-W,x=function(e){return e.getBoundingClientRect().left-q.left+s.scrollLeft},L=x(b),R=L+b.offsetWidth,to=null;if(L-s.scrollLeft<23.5)to=L-24;else if(R-s.scrollLeft>W-23.5){var need=R-W+24;to=mx;[].some.call(s.children,function(c){var v=x(c)-24;if(v>=need-.5){to=Math.min(v,mx);return true}})}if(to!==null&&Math.abs(to-s.scrollLeft)>.5)s.scrollTo({left:Math.max(0,to),behavior:STILL?'auto':'smooth'})}
+// rough 15: naan and rice come up under the main dish just added, each one tap
+var MAIN=['cur','specials','veg','sizzlers'],WK=['breads','rice'];
+function qty(k,i){return cart.filter(function(c){return c.k==k&&c.i==i}).reduce(function(a,c){return a+c.q},0)}
+// rough 18, Saabi 27 Nov 2026: "when multiple times one item is added, it should change total of that specific item also."
+// The total of one dish in the order, every line of it (a curry can be in with chicken and with lamb), at the price the order charges.
+function rowT(k,i){return cart.filter(function(c){return c.k==k&&c.i==i}).reduce(function(a,c){return a+ln(c).p*c.q},0)}
+function an(x){return(M().fine.leg.find(function(l){return l[0]==x})||['',x])[1]}
+function sg(a,vh){return a.map(function(x){return'<i class="alg alg-'+x+'"><svg aria-hidden="true"><use href="#alg-'+x+'"/></svg>'+(vh?'<span class="vh">'+esc(an(x))+'</span>':'')+'</i>'}).join('')}
+function wrows(){return WK.map(function(k){var s=sec(k),v=[];s.i.forEach(function(x,i){if(!nope(x.a))v.push([x,i])});var sh=v.length?(v[0][0].a||[]).filter(function(c){return v.every(function(y){return(y[0].a||[]).indexOf(c)>-1})}):[];return{k:k,s:s,v:v,sh:sh}}).filter(function(r){return r.v.length})}
+function strip(){var r=wrows();if(!r.length)return'';return'<p class="wh" id="wth">'+t('wt')[r.length>1?0:r[0].k=='breads'?1:2]+'</p>'+r.map(function(o){return'<div class="wr"><p class="wl"><span>'+esc(o.s.t)+'</span>'+(o.sh.length?'<span class="wa">'+sg(o.sh,1)+'</span>':'')+'</p><div class="ws">'+o.v.map(function(y){var x=y[0],ex=(x.a||[]).filter(function(c){return o.sh.indexOf(c)<0});return'<button type="button" class="wc" data-k="'+o.k+'" data-i="'+y[1]+'" aria-label="'+t('add')+' '+esc(x.n)+', '+x.p+(ex.length?', '+ex.map(function(c){return esc(an(c))}).join(', '):'')+'"><b>'+esc(x.n)+'</b>'+(ex.length?'<span class="wa" aria-hidden="true">'+sg(ex)+'</span>':'')+'<span class="wp" data-u="'+x.p+'" aria-hidden="true">'+x.p+'</span><i class="wn" aria-hidden="true">'+PLUS+'</i></button>'}).join('')+'</div></div>'}).join('')}
+function wpaint(){document.querySelectorAll('.wc').forEach(function(b){var q=qty(b.dataset.k,+b.dataset.i);b.classList.toggle('on',q>0);b.querySelector('.wn').innerHTML=q||PLUS;var w=b.querySelector('.wp');if(w)w.textContent=q?pf(rowT(b.dataset.k,+b.dataset.i)):w.dataset.u})}
+function side(k,i){if(MAIN.indexOf(k)<0)return;var at=k+'/'+i,o=$('wt');if(o&&o.dataset.at==at)return;var p=(document.querySelector('.it .add[data-k="'+k+'"][data-i="'+i+'"]')||{}).parentNode;if(!p)return;if(o)o.remove();var w=document.createElement('div'),sh=strip();w.className='wt';w.id='wt';w.dataset.at=at;w.setAttribute('role','group');w.setAttribute('aria-labelledby','wth');w.innerHTML=sh;w.hidden=!sh;p.closest('.it').appendChild(w);wpaint()}
+function addIt(k,i,o){var a=document.querySelector('.it .add[data-k="'+k+'"][data-i="'+i+'"]'),c={k:k,i:i};if(o)c.o=o;keepAt(function(){return a?a.getBoundingClientRect().top:0},function(){put(c);side(k,i)});if(a&&MAIN.indexOf(k)>=0)bring($('wt'),a.closest('.it').querySelector('h3'))}
+// rough 16: a curry row is its sauce; the guest picks the main ingredient and the spice level in a pop-up, as for a biryani
+function its(k){return k=='curries'?step(0):sec(k).i}function ings(){return step(1).filter(function(x){return!nope(x.a)})}
+function pf(c){return(c/100).toFixed(2).replace('.',',')}function low(){var g=ings();return g.length?Math.min.apply(null,g.map(function(x){return num(x.p)})):0}
+function spr(){var r=t('sr0'),l=step(2);return r[0]+l[0].n+r[1]+l[l.length-1].n+r[2]}
+function curNote(){var v=ings().map(function(x){return x.n.toLowerCase()});return(v.length?t('cw')+(v.length<2?v[0]:v.slice(0,-1).join(', ')+t('or')+v[v.length-1])+'. ':'')+spr()}
+function item(s,x,i){var k=s.k=='curries'?'cur':s.k,opt=k=='cur'||k=='biryani'||k=='sizzlers'||k=='specials',p=k=='cur'?t('from')+' '+pf(low()):x.p;return'<div class="it"'+(x.g?' id="'+x.g+'"':'')+'><div><h3>'+esc(x.n)+alg(x.a)+'</h3>'+(x.d?'<p class="d">'+esc(x.d)+'</p>':'')+'</div><span class="ctl"><span class="pr" aria-hidden="true">'+(k=='cur'?'<span><small>'+t('from')+'</small> <b>'+pf(low())+'</b></span>':x.p)+'</span><button class="add" data-k="'+k+'" data-i="'+i+'"'+(opt?' data-opt':'')+' aria-label="'+t('add')+' '+esc(x.n)+', '+p+'"><i>'+PLUS+'</i></button></span></div>'}
+function draw(){var pm=ptm();if(pm){T.en.pp='Earn points on orders from '+pm+'. Swap them for offers.';T.es.pp='Suma puntos con pedidos desde '+pm+'. Cámbialos por ofertas.'}document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=t(e.dataset.t)});document.querySelectorAll('[data-al]').forEach(function(e){e.setAttribute('aria-label',t(e.dataset.al))});var o=L=='en'?'es':'en';$('lg').textContent=o.toUpperCase();$('lg').lang=o;$('lg').setAttribute('aria-label',o=='es'?'Español':'English');
+$('cats').innerHTML=M().secs.map(function(s,i){return'<a href="#s-'+s.k+'"'+(i?'':' aria-current="true"')+'><span>'+esc(s.t)+'</span></a>'}).join('');
+$('list').innerHTML=M().secs.map(function(s,i){return'<section class="sec" id="s-'+s.k+'">'+(i?'':'<div class="hr">')+'<h2 class="rv"><span>'+esc(s.t)+'</span></h2>'+(i?'':'<a class="kl" href="#leg" aria-label="'+t('key')+'">'+t('ak')+'</a></div>')+(function(n){return n?'<p class="note">'+esc(n).replace('raita','raita'+(s.k=='biryani'?alg(['D']):''))+(s.sauce?' + '+s.sauce:'')+'</p>':''})(s.k=='curries'?curNote():s.k=='specials'&&!s.note?spr():s.note)+'<div class="list">'+its(s.k).map(function(x,i){return item(s,x,i)}).join('')+'</div>'+'</section>'}).join('')+'<div class="fine"><h3 class="lh" id="leg">'+t('key')+'</h3><div class="leg">'+M().fine.leg.map(function(x){return'<span><i class="alg alg-'+x[0]+'"><svg aria-hidden="true"><use href="#alg-'+x[0]+'"/></svg></i>'+esc(x[1])+'</span>'}).join('')+'</div><p class="note">'+t('alq')+call()+'</p>'+M().fine.p.slice(1).map(function(p){return'<p class="note">'+esc(p)+'</p>'}).join('')+'</div>';
+paint();spy();reveal();chips();$('srch').placeholder=t('sq');$('srch').setAttribute('aria-label',t('sr'));$('srn').textContent=t('srn');find()}
+// search the menu by dish name or description; a main ingredient or a spice level shows every curry
+function nrm(x){return String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+// allergies: a guest hides every dish that carries what they cannot eat; the choice stays on this phone for all five houses
+var NO=[];try{NO=JSON.parse(localStorage['dd-no']||'[]').filter(function(c){return DD.m.en.fine.leg.some(function(l){return l[0]==c})})}catch(e){NO=[]}
+function nope(a){return(a||[]).some(function(c){return NO.indexOf(c)>-1})}
+function says(a){a=M().fine.leg.filter(function(l){return a.indexOf(l[0])>-1}).map(function(l){return l[1].toLowerCase()});return a.length<2?a[0]:a.slice(0,-1).join(', ')+t('or')+a[a.length-1]}
+function chips(){$('alt').textContent=t('al');$('alh').textContent=t('alh');$('alc').innerHTML=M().fine.leg.map(function(l){return'<button type="button" data-no="'+l[0]+'" aria-pressed="'+(NO.indexOf(l[0])>-1)+'"><i class="alg alg-'+l[0]+'"><svg aria-hidden="true"><use href="#alg-'+l[0]+'"/></svg></i>'+esc(l[1])+'</button>'}).join('');$('alq').innerHTML=t('alq')+call()}
+function nochg(){try{localStorage['dd-no']=JSON.stringify(NO)}catch(e){}[].forEach.call(document.querySelectorAll('#alc button'),function(b){b.setAttribute('aria-pressed',NO.indexOf(b.dataset.no)>-1)});find()}
+function find(){var q=nrm($('srch').value).trim(),any=false,n=0,all=0,gi=ings();document.body.classList.toggle('fnd',!!q);document.querySelectorAll('#list .sec').forEach(function(s){var k=s.id.slice(2),h=nrm(s.querySelector('h2').textContent),hit=false,cu=k=='curries',ex=cu?gi.concat(step(2)).map(function(x){return nrm(x.n)}):[];if(cu){var nb=s.querySelector('.note'),lo=pf(low());if(nb)nb.textContent=curNote();s.querySelectorAll('.it').forEach(function(it){it.querySelector('.pr b').textContent=lo;var a=it.querySelector('.add');a.setAttribute('aria-label',t('add')+' '+it.querySelector('h3').firstChild.nodeValue.trim()+', '+t('from')+' '+lo)})}s.querySelectorAll('.it').forEach(function(it){var x=its(k)[+it.querySelector('.add').dataset.i],h3=it.querySelector('h3'),d=it.querySelector('.d'),no=nope(x.a)||cu&&!gi.length,ok=!no&&(!q||h.indexOf(q)>-1||nrm(h3.firstChild.nodeValue).indexOf(q)>-1||(d&&nrm(d.textContent).indexOf(q)>-1)||ex.some(function(e){return e.indexOf(q)>-1}));all++;if(!no)n++;it.hidden=!ok;if(ok)hit=true});s.hidden=!hit;if(hit)any=true});
+document.querySelectorAll('#cats a').forEach(function(a){var w=$(a.getAttribute('href').slice(1));a.hidden=!!(w&&w.hidden)});
+var f=document.querySelector('#list .fine');if(f)f.hidden=!!q;$('srn').hidden=any;
+var act=NO.length>0;$('alb').classList.toggle('on',act);$('aln').hidden=!act;$('aln').textContent=NO.length;$('alb').setAttribute('aria-label',t('al')+(act?', '+NO.length+t(NO.length==1?'alk1':'alk'):''));$('alst').hidden=!act;if(act)$('alst').innerHTML='<span>'+(n?t('alS').replace('{a}',esc(says(NO))).replace('{n}',n).replace('{t}',all):t('al0'))+'</span><button type="button" class="u" id="alx">'+t('alx')+'</button>';
+var w=$('wt');if(w){var sh=strip();w.innerHTML=sh;w.hidden=!sh;wpaint()}spy()}
+var secs=[],on=-1;function spy(){secs=[].slice.call(document.querySelectorAll('.sec[id]'));on=-1;mark()}
+function mark(){var i=0;secs.forEach(function(s,j){if(!s.hidden&&s.getBoundingClientRect().top<innerHeight*.34)i=j});if(i===on)return;on=i;document.querySelectorAll('.cats a').forEach(function(a,j){a.setAttribute('aria-current',j===i);if(j===i)a.parentNode.scrollTo({left:a.offsetLeft-a.parentNode.offsetLeft-24})})}
+// ---- sheets
+function top(x){return'<div class="tp"><h2>'+esc(x)+'</h2><button class="x" aria-label="'+t('cl')+'">'+X+'</button></div>'}
+function show(html,full){var d=$('dlg');keep();d.classList.toggle('full',!!full);$('sheet').innerHTML=html;if(d.classList.contains('out')){unshut(d);if(!(history.state&&history.state.sheet))history.pushState({sheet:1},'')}if(!d.open){history.scrollRestoration='manual';history.pushState({sheet:1},'');d.showModal()}d.scrollTop=0}
+// closing a sheet and the phone's Back do the same thing, and nothing typed is lost
+$('dlg').addEventListener('close',function(){keep();if(history.state&&history.state.sheet)history.back()});
+// rough 17: the sheet slides back down (200 ms, r17.css .out) and only then closes. The cross, a tap outside, Back,
+// Escape and Add all go this way; a sheet called back while it is going down turns round from where it is.
+var shutT,shutE;function unshut(d){clearTimeout(shutT);if(shutE)d.removeEventListener('transitionend',shutE);shutE=null;d.classList.remove('out')}
+function shut(){var d=$('dlg');if(!d.open||d.classList.contains('out'))return;d.classList.add('out');var done=function(){d.close();unshut(d)};shutE=function(e){if(e.target==d&&!e.pseudoElement)done()};d.addEventListener('transitionend',shutE);shutT=setTimeout(done,260)}
+$('dlg').addEventListener('cancel',function(e){e.preventDefault();shut()});
+addEventListener('popstate',function(){if($('dlg').open)shut();setTimeout(function(){if(!(history.state&&history.state.sheet))history.scrollRestoration='auto'})});if(history.state&&history.state.sheet)history.replaceState(null,'');
+function cartSheet(){show(top(t('yo'))+(cart.length?cart.map(function(c,i){var o=ln(c);return'<div class="ln"><div><b>'+esc(o.n)+'</b>'+(o.x.length?'<small>'+esc(o.x.join(', '))+'</small>':'')+'</div><span style="font-variant-numeric:tabular-nums">'+eur(o.p*c.q)+'</span><div class="q"><button data-q="-1" data-i="'+i+'" aria-label="'+t('less')+' '+esc(o.n)+'">−</button><span>'+c.q+'</span><button data-q="1" data-i="'+i+'" aria-label="'+t('more')+' '+esc(o.n)+'">+</button></div></div>'}).join('')+'<p class="sum"><span>'+t('to')+'</span><span>'+eur(total())+'</span></p><div class="ft"><button class="btn fill go" data-open="pay">'+t('ch')+'</button></div>':'<p>'+t('em')+'</p>'))}
+function fs(l,r){return'<fieldset class="st"><legend>'+l+'</legend>'+r+'</fieldset>'}
+function legs(a){a=a||[];return a.length?'<div class="leg" style="margin-top:20px">'+a.map(function(x){return'<span><i class="alg alg-'+x+'"><svg aria-hidden="true"><use href="#alg-'+x+'"/></svg></i>'+esc(an(x))+'</span>'}).join('')+'</div>':''}
+function optSheet(k,i){var cu=k=='cur',s=cu?0:sec(k),it=cu?step(0)[i]:s.i[i],b=cu?fs(t('mi'),radio('o0',step(1),undefined,1))+fs(t('sp'),radio('o1',step(2))):k=='biryani'?fs(t('wi'),radio('o0',[{n:t('cs')},{n:t('ra'),a:['D']}]))+fs(t('sp'),radio('o1',step(2))):k=='specials'?fs(t('sp'),radio('o0',step(2))):fs(esc(s.note)+' + '+s.sauce,radio('o0',[{n:t('no')}].concat(step(0).map(function(x){return{n:x.n,a:x.a}}))));show(top(it.n)+(it.d?'<p class="hint" style="margin:0">'+esc(it.d)+'</p>':'')+legs(it.a)+b+'<div class="ft"><button class="btn fill go p" id="oa" data-k="'+k+'" data-i="'+i+'"><span>'+t('addO')+'</span><span id="op">'+(cu?'':eur(num(it.p)))+'</span></button></div>')}
+// a dish link opens the dish, ready to add
+function dishSheet(k,i){var it=sec(k).i[i];show(top(it.n)+(it.d?'<p class="hint" style="margin:0">'+esc(it.d)+'</p>':'')+legs(it.a)+'<div class="ft"><button class="btn fill go p" id="da" data-k="'+k+'" data-i="'+i+'"><span>'+t('addO')+'</span><span>'+eur(num(it.p))+'</span></button></div>')}
+// ---- checkout
+var P={how:null,when:null,time:null,pay:'cash',tip:0};
+function open(){var m=clock().m;return m>=h.o&&m<=h.c-30}
+function val(i){var e=$(i);return e?e.value.trim():P[i]||''}
+function keep(){['cn','ct','ce','as','an','af','ap','nt','day'].forEach(function(i){var e=$(i);if(e)P[i]=e.value})}
+function times(){return slots(h,val('day')||P.day)}
+function btns(g,l,sel){return l.map(function(x){return'<button type="button" data-g="'+g+'" data-v="'+x[0]+'" aria-pressed="'+(x[0]===sel)+'">'+x[1]+'</button>'}).join('')}
+function fld(id,k,a){return'<label class="fl" id="l-'+id+'"><span class="lb">'+t(k)+'</span><input id="'+id+'" value="'+esc(P[id]||'')+'" '+(a||'')+'></label>'}
+function pay(){if(!P.ct)P.ct='+34 ';if(!P.day||P.day<day(0))P.day=slots(h,day(0)).length?day(0):day(1);var asap=open();if(!asap&&P.when=='asap')P.when=null;if(!asap)P.when='sch';
+var l=P.when=='sch'?times():[];if(l.indexOf(P.time)<0)P.time=null;
+show(top(t('yo'))+'<div class="desk"><p id="ps" aria-live="polite"></p></div>'+
+'<fieldset class="fl" id="l-how"><legend>'+t('how')+'</legend><div class="chips q2">'+btns('how',[['co',t('co')],['de',t('de')]],P.how)+'</div></fieldset>'+
+(P.how=='de'?fld('as','st','autocomplete="address-line1"')+'<div class="two">'+fld('an','no2','maxlength="8"')+fld('af','fl','maxlength="14"')+'</div>'+fld('ap','pc','inputmode="numeric" autocomplete="postal-code" maxlength="5"'):'')+
+'<fieldset class="fl" id="l-when"><legend>'+t('when')+'</legend>'+(asap?'<div class="chips q2 wh">'+btns('when',[['asap',t('asap')],['sch',t('sch')]],P.when)+'</div>':'<p>'+t(clock().m>=h.o&&clock().m<=h.c?'last':'shut')+'</p>')+'</fieldset>'+
+(P.when=='sch'?'<label class="fl"><span class="lb">'+t('d')+'</span><span class="dt"><b id="dw" style="font-weight:400"></b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v13H4zM4 10.5h16M8 4v4M16 4v4"/></svg><input type="date" id="day" min="'+day(0)+'" max="'+day(14)+'" value="'+P.day+'" aria-label="'+t('d')+'"></span></label><fieldset class="fl" id="l-time"><legend>'+t('ti')+'</legend><div class="chips q4">'+(l.length?btns('time',l.map(function(x){return[x,hm(x)]}),P.time):'<p style="grid-column:1/-1" class="hint">'+t('none')+'</p>')+'</div></fieldset>':'')+
+fld('cn','nm','autocomplete="name" maxlength="60"')+fld('ct','te','type="tel" inputmode="tel" autocomplete="tel" maxlength="20"')+fld('ce','em2','type="email" inputmode="email" autocomplete="email" maxlength="90"')+
+'<label class="fl"><span class="lb">'+t('nt')+'</span><textarea id="nt" placeholder="'+t('nte')+'" maxlength="300">'+esc(P.nt||'')+'</textarea></label>'+
+'<fieldset class="fl"><legend>'+t('pay')+'</legend>'+(P.how=='de'?'<div class="chips py">'+btns('pay',[['cash',t('cash')],['card',t('card')]],P.pay)+'</div>':'<p>'+t(P.how?'counter':'payw')+'</p>')+'</fieldset>'+
+'<details class="tip"'+(P.tip?' open':'')+'><summary class="u" style="width:max-content">'+t('tip')+'</summary><div class="chips q4 tq" style="margin-top:8px">'+btns('tip',[[0,t('notip')],[100,'1\u00a0€'],[200,'2\u00a0€'],[300,'3\u00a0€']],P.tip)+'</div></details>'+
+'<p class="sum"><span>'+t('to')+'</span><span>'+eur(total()+P.tip)+'</span></p><p class="priv">'+t('pv')+' <button type="button" id="pv">'+t('pl')+'</button></p><p class="hint" id="pvh" role="status" style="margin:0"></p><button class="btn fill go p" id="po"><span>'+t('go')+'</span><span>'+eur(total()+P.tip)+'</span></button>',1);
+if($('dw'))$('dw').textContent=cap(longday(P.day,L));wasP=[];tell();if(tried)check()}
+var wasP=[],tried=0;function okP(){return tel(val('ct'))}function okE(){return mailOk(val('ce'))}function okW(){return P.when=='asap'||(P.when=='sch'&&P.time!==null)}function okA(){return P.how!='de'||(val('as')&&val('an')&&/^38\d{3}$/.test(val('ap')))}
+function check(){var r=$('sheet'),n=0;wipe(r);function m(i,k){var e=$('l-'+i);if(e){bad(e,t(k));n++}}if(!P.how)m('how','eH');if(P.how=='de'){if(!val('as')||!val('an')){m(val('as')?'an':'as','eS');if(!val('as')&&!val('an'))$('l-an').classList.add('bad')}if(!/^38\d{3}$/.test(val('ap')))m('ap',/^\d{5}$/.test(val('ap'))?'eP2':'eP')}if(!P.when)m('when','eW');if(P.when=='sch'&&P.time===null){if(times().length)m('time','eT');else{$('l-time').classList.add('bad');n++}}if(!val('cn'))m('cn','eN');if(!okP())m('ct','ephone');if(!okE())m('ce','eE');return!n}
+function tale(){var s=P.how?t('s1')[P.how=='de'?1:0]+tied(h.n):tied(h.n);if(P.when=='asap')s+=t('s2');if(P.when=='sch'&&P.time!==null)s+=', '+longday(val('day')||P.day,L)+t('at')+hm(P.time);if(val('cn'))s+=t('s3')+val('cn');return s}
+function tell(){if(!$('ps'))return;var now=tale().split(' '),k=0;$('ps').innerHTML=now.map(function(w,i){return wasP[i]===w?esc(w):'<span class="w" style="--i:'+(k++)+'">'+esc(w)+'</span>'}).join(' ');wasP=now;if(tried)check()}
+function over(){var b=cart.map(function(c){var o=ln(c);return'<div class="ln"><div><b>'+c.q+' '+esc(o.n)+'</b>'+(o.x.length?'<small>'+esc(o.x.join(', '))+'</small>':'')+'</div><span style="font-variant-numeric:tabular-nums">'+eur(o.p*c.q)+'</span></div>'}).join('')+(P.tip?'<div class="ln"><div><b>'+t('tip').replace(/ \(.*/,'')+'</b></div><span>'+eur(P.tip)+'</span></div>':'')+'<p class="sum"><span>'+t('to')+'</span><span>'+eur(total()+P.tip)+'</span></p>',
+to=P.how=='de'?t('to2')+' '+esc(val('as')+' '+val('an')+(val('af')?', '+val('af'):'')+', '+val('ap')):t('cr')+' '+esc(h.s);tried=0;
+show(top(t('done'))+'<div class="ok"><p class="sen">'+esc(tale())+'</p>'+b+''+(P.nt&&P.nt.trim()?'<div class="ln"><div><b>'+t('ntl')+'</b><small>'+esc(P.nt.trim())+'</small></div></div>':'')+'<p>'+to+'</p><p class="ref">DD 0001</p><p>'+t('ok')+'</p><p>'+t('cl2')+call()+'</p><p class="hint">'+t('smp')+'</p><p><a class="u" href="index.html">'+t('home')+esc(h.n)+'</a></p></div>',1)}
+$('srch').addEventListener('input',find);$('srch').addEventListener('search',find);
+document.addEventListener('click',function(e){if(e.target==$('dlg'))return shut();
+// a sign says its name when it is tapped
+var as=e.target.closest('.as');if(as){e.preventDefault();var w=as.closest('.it,.ch,.note'),a0=w.querySelector('.an');if(a0)return a0.remove();var s=document.createElement('small');s.className='an';s.textContent=[].map.call(as.querySelectorAll('.vh'),function(x){return x.textContent}).join(', ');(as.closest('h3')||as.parentNode).appendChild(s);return}
+var b=e.target.closest('button');if(!b)return;var d=b.dataset;if(b.id=='alb'){var o=b.getAttribute('aria-expanded')!='true';b.setAttribute('aria-expanded',o);$('alp').hidden=$('alq').hidden=!o;return}if(d.no){var j=NO.indexOf(d.no);j<0?NO.push(d.no):NO.splice(j,1);return nochg()}if(b.id=='alx'){NO=[];nochg();return $('alb').focus()}
+
+if(b.classList.contains('wc')){put({k:d.k,i:+d.i});showChip(b);return}
+if(d.open=='cart')return cartSheet();if(d.open=='pay')return pay();if(b.className=='x')return shut();
+if(b.classList.contains('dec')){for(var j=cart.length-1;j>=0;j--)if(cart[j].k==d.k&&cart[j].i==+d.i){if(--cart[j].q<1)cart.splice(j,1);break}save();paint();return}
+if(b.classList.contains('add'))return 'opt' in d?optSheet(d.k,+d.i):addIt(d.k,+d.i);
+if(d.q){var c=cart[+d.i];c.q+=+d.q;if(c.q<1)cart.splice(+d.i,1);save();paint();var y=$('dlg').scrollTop;cartSheet();$('dlg').scrollTop=y;return}
+if(b.id=='pv'){$('pvh').textContent=t('pt');return}
+if(b.id=='da'){shut();return addIt(d.k,+d.i)}
+if(b.id=='oa'){var o=[],miss=0;wipe($('sheet'));[].forEach.call($('sheet').querySelectorAll('.st'),function(f){var r=f.querySelector('input:checked');if(r)o.push(+r.value);else{miss=1;bad(f,t('eO'))}});if(miss)return lead($('sheet'));shut();return addIt(d.k,+d.i,o)}
+if(d.g){keep();P[d.g]=d.g=='time'||d.g=='tip'?+d.v:d.v;var y2=$('dlg').scrollTop;pay();$('dlg').scrollTop=y2;var f=$('sheet').querySelector('[data-g="'+d.g+'"][data-v="'+d.v+'"]');if(f)f.focus({preventScroll:true});return}
+if(b.id=='po'){keep();tried=1;if(!check())return lead($('sheet'));clearTimeout(tm);over();cart=[];P.nt='';P.tip=0;P.time=null;save();paint()}});
+var tm;document.addEventListener('input',function(e){if($('dlg').open&&/^(cn|ct|ce|as|an|af|ap|nt)$/.test(e.target.id)){clearTimeout(tm);tm=setTimeout(tell,300)}});
+document.addEventListener('change',function(e){if(/^o\d$/.test(e.target.name||'')){var f=e.target.closest('.st');good(f);if($('oa').dataset.k=='cur'&&e.target.name=='o0')$('op').textContent=eur(num(step(1)[+e.target.value].p));if($('oa').dataset.k=='sizzlers'){var z=sec('sizzlers');$('op').textContent=eur(num(z.i[+$('oa').dataset.i].p)+(+e.target.value?num(z.sauce):0))}return}if(e.target.id=='day'){keep();if(!P.day||P.day<e.target.min)P.day=e.target.min;if(P.day>e.target.max)P.day=e.target.max;var y=$('dlg').scrollTop;pay();$('dlg').scrollTop=y}});
+$('lg').onclick=function(){L=L=='en'?'es':'en';putL(L);draw()};
+addEventListener('pagereveal',function(e){if(!e.viewTransition)return;unmorph();var u=came();if(/index\.html/.test(u)&&/^#s-/.test(location.hash)){var w=document.querySelector(location.hash+' h2');if(w){w.style.transition='none';w.classList.add('seen');w.firstChild.style.viewTransitionName='word'}}e.viewTransition.finished.then(unmorph)});
+// the order is carried as the menu scrolls by
+function run(){if(secs.length)mark()}addEventListener('scroll',run,{passive:true});run();
+// a saved line this menu cannot read (an older version of the page) is dropped, never shown broken
+cart=cart.filter(function(c){try{return ln(c).n!==undefined}catch(e){return false}});
+// a link to one dish opens it; a link to a dish this house does not serve says so; a section link only scrolls
+function dish(load){var g;try{g=decodeURIComponent(location.hash.slice(1))}catch(e){g='\u0000'}var el=g&&document.getElementById(g),it=el&&el.classList.contains('it');if(!el){if(g)toast(t('nod'));return}if(!load&&!it)return;
+document.documentElement.style.scrollBehavior='auto';el.scrollIntoView(it?{block:'center'}:undefined);requestAnimationFrame(function(){document.documentElement.style.scrollBehavior=''});if(it){var d=el.querySelector('.add').dataset;'opt' in d?optSheet(d.k,+d.i):dishSheet(d.k,+d.i)}}
+addEventListener('hashchange',function(){if(location.hash&&location.hash!='#order'&&!$('dlg').open)dish()});
+draw();if(location.hash=='#order'){history.replaceState(0,'',location.pathname+location.search);cartSheet()}else if(location.hash)dish(1);
+})();
+</script><i id="end"></i></body></html>

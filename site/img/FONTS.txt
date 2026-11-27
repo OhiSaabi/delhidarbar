@@ -1,0 +1,4 @@
+Fonts in this folder
+
+Eczar by Rosetta Type Foundry and Archivo by Omnibus-Type are used under the SIL Open Font License, version 1.1.
+The licence: https://openfontlicense.org
