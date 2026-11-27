@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171513"><title>Delhi Darbar</title><link rel="icon" href="data:,"><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script><style>@font-face{font-family:Archivo;src:url(img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171513"><title>Delhi Darbar</title><link rel="icon" href="data:,"><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script><script>/* the opening film plays once per visit, only when the guest arrives at the front door from outside the site (the site is this page's folder, so a preview cover page beside it counts as outside) */(function(){var d=document.documentElement,o=location.origin+location.pathname.replace(/[^\/]*$/,''),s=0;try{var a=window.navigation&&navigation.activation,f=a&&a.from&&a.from.url||'',r=document.referrer||'',n=performance.getEntriesByType('navigation')[0];s=f.indexOf(o)==0||r.indexOf(o)==0||!!(n&&n.type=='back_forward')}catch(e){}try{if(sessionStorage.ddfilm=='1')s=1}catch(e){}if(!s){d.classList.add('intro','filmon');if(matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('rm')}})()</script><style>@font-face{font-family:Archivo;src:url(img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ink:#171513;--lift:#211e1b;--paper:#FFFFFF;--text:#171513;--soft:#57524C;--must:#D8A31E;--white:#FBFAF8;--dim:#C6C0B8;--line:#E4E2DF;--line2:#3a3530;--serif:Archivo,system-ui,sans-serif;--sans:Archivo,system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;font:400 18px/1.5 var(--sans);background:var(--ink);color:var(--white)}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}ul{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}
@@ -39,9 +39,22 @@ main{width:var(--w);min-height:100svh;margin:0 auto;display:flex;flex-direction:
 .loc{display:inline-flex;align-items:center;min-height:44px;color:var(--white);text-decoration:underline;text-decoration-color:var(--must);text-decoration-thickness:2px;text-underline-offset:6px}
 .msg:empty{display:none}.msg{position:fixed;left:var(--x,0);right:0;bottom:0;margin:0 auto;width:var(--w);background:var(--lift);color:var(--white);padding:14px 24px calc(14px + env(safe-area-inset-bottom));z-index:9;text-align:center}
 .vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-@keyframes up{from{opacity:0;transform:translateY(12px)}}
-@media(prefers-reduced-motion:no-preference){.hs li{animation:up .7s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(120ms + var(--i)*70ms)}}
+/* the five houses arrive as one wave: the first moves furthest, the gaps shrink, the last ones catch up */
+@keyframes up{from{opacity:0;transform:translateY(var(--y,12px))}}
+.hs li:nth-child(1){--d:0ms;--y:12px}.hs li:nth-child(2){--d:55ms;--y:11px}.hs li:nth-child(3){--d:100ms;--y:10px}.hs li:nth-child(4){--d:135ms;--y:9px}.hs li:nth-child(5){--d:160ms;--y:8px}
+@media(prefers-reduced-motion:no-preference){.hs li{animation:up .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--b,60ms) + var(--d,0ms))}}
 .still .hs li{animation:none}
+/* the opening film: a 2 s chandelier that shrinks onto the chandelier inside the real logo; the page waits under it */
+html.intro .hd img,html.intro .hs li,html.intro .row{opacity:0}
+html.intro .hs li{animation:none}
+.seen .hs li{--b:0ms}
+.seen .row{animation:fi .4s var(--ease-out) 160ms both}
+.film{display:none}
+html.filmon .film{display:block;position:fixed;inset:0;z-index:10;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}
+/* the film's own black decodes 1 to 2 levels above the page black on some screens; a soft oval edge melts it into the page so no box shows, full size or shrunk */
+.fw{position:absolute;top:0;left:50%;height:100%;aspect-ratio:704/1280;translate:-50% 0;transform-origin:49.84% 38.05%;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
+.fw>*{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.fw img,.rm .fw video{display:none}.rm .fw img{display:block}
 @media(max-height:700px){.hs b{font-size:26px}.hs span{font-size:14px;margin-top:4px}}
 @media(max-width:340px){.hs b{font-size:26px}}
 /* Theme A, chosen by Saabi on 26 Nov 2026 ("Theme A"). Laid last on every page, so it wins over app.css and page.css.
@@ -310,7 +323,7 @@ dialog.out{pointer-events:none}
    count, and grows leftwards into that room. The room is an invisible line of zero height under the price. */
 .wc .wp{text-align:right}
 .wc .wp::after{content:"00,00";display:block;height:0;overflow:hidden;visibility:hidden}
-</style></head><body><main><div class="hd"><img src="img/logo_DD_mustard.svg" alt="Delhi Darbar, Experience Wow!!"></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+</style></head><body><div class="film" aria-hidden="true"><div class="fw"><video muted playsinline preload="auto" disablepictureinpicture disableremoteplayback></video><img alt=""></div></div><main><div class="hd"><img src="img/logo_DD_mustard.svg" alt="Delhi Darbar, Experience Wow!!"></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
 function getL(){try{return localStorage.ddl||'en'}catch(e){return'en'}}function putL(l){try{localStorage.ddl=l}catch(e){}}
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -345,5 +358,35 @@ document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function
 function nm(a,on){var b=a&&a.querySelector('b');if(b)b.style.viewTransitionName=on?'name':''}
 document.querySelectorAll('.hs a').forEach(function(a){a.addEventListener('click',function(){nm(a,1)})});
 addEventListener('pageshow',function(e){if(e.persisted)document.querySelectorAll('.hs a').forEach(function(a){nm(a,0)})});
+// the opening film: plays once per visit, muted; a tap or any key skips it. At 1.2 s the film shrinks so its
+// chandelier lands on the chandelier inside the real logo, the film fades as the logo comes in, then the houses wave in.
+// Anchors are measured on the film's last frame (video px, 704 x 1280) and on the logo drawing (1000 x 574.1):
+// outer candle centres 172.4 and 529.4, mean flame tip 487 in the film; 706.5 and 887, mean flame tip 76 in the logo.
+(function(){var d=document.documentElement;if(!d.classList.contains('filmon')){var x=document.querySelector('.film');if(x)x.remove();return}
+try{sessionStorage.ddfilm='1'}catch(e){}
+var F=document.querySelector('.film'),W=F.querySelector('.fw'),V=W.querySelector('video'),P=W.querySelector('img'),G=document.querySelector('.hd img'),rm=d.classList.contains('rm'),st=0,go=0,an=[],ga=null,tm=[];
+function later(f,ms){tm.push(setTimeout(f,ms))}
+function stop(){tm.forEach(clearTimeout);tm=[]}
+function wave(){d.classList.remove('intro');d.classList.add('seen')}
+function fade(el,ms,from){return el.animate([{opacity:from||0},{opacity:1}],{duration:ms,easing:'cubic-bezier(.23,1,.32,1)',fill:'backwards'})}
+function all(ms){fade(G,ms);document.querySelectorAll('.hs li,.row').forEach(function(e){fade(e,ms)})}
+function finish(){if(st==2)return;st=2;stop();removeEventListener('keydown',skip);d.classList.remove('filmon');V.pause();V.removeAttribute('src');F.remove()}
+function skip(){if(st)return;st=1;stop();var o=+getComputedStyle(G).opacity||0;an.forEach(function(a){a.pause()});if(ga)ga.cancel();F.style.pointerEvents='none';
+  F.animate([{opacity:1},{opacity:0}],{duration:150,easing:'ease-out',fill:'forwards'});wave();if(rm)all(200);else fade(G,200,o);later(finish,170)}
+F.addEventListener('click',skip);addEventListener('keydown',skip);
+later(function(){if(!go)skip()},1200);later(skip,4000);
+if(rm){P.src='img/chandelier.jpg';(P.decode?P.decode():Promise.resolve()).then(function(){if(st)return;go=1;
+  later(function(){if(st)return;st=1;F.animate([{opacity:1},{opacity:0}],{duration:500,easing:'ease',fill:'forwards'});wave();all(500);later(finish,520)},900)},skip);return}
+function land(){Promise.resolve(G.decode?G.decode():0).catch(function(){}).then(function(){if(st)return;
+  var ms=Math.max(250,(V.duration||2)*1000-V.currentTime*1000),g=G.getBoundingClientRect(),w=W.getBoundingClientRect(),lw=g.width||g.height*1000/574.1,
+      s=.1805*lw/(357/704*w.width),dx=g.left+.79675*lw-(w.left+350.9/704*w.width),dy=g.top+76/574.1*g.height-(w.top+487/1280*w.height);
+  an.push(W.animate([{transform:'none'},{transform:'translate('+dx+'px,'+dy+'px) scale('+s+')'}],{duration:ms,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}));
+  an.push(W.animate([{opacity:1},{opacity:0}],{duration:350,delay:ms-350,easing:'ease-in',fill:'forwards'}));
+  ga=G.animate([{opacity:0},{opacity:1}],{duration:350,delay:ms-350,easing:'ease-out',fill:'backwards'});
+  later(wave,ms-100);later(finish,ms+30)})}
+function watch(){var t=V.currentTime;if(st)return;if(t>=1.2||V.ended)return land();
+  if(V.requestVideoFrameCallback)V.requestVideoFrameCallback(watch);else requestAnimationFrame(watch)}
+V.addEventListener('playing',function(){if(go)return;go=1;watch()});
+V.src='img/chandelier.mp4';var p=V.play();if(p&&p.catch)p.catch(skip)})();
 addEventListener('pagereveal',function(e){if(!e.viewTransition)return;document.documentElement.classList.add('still');var m=/\/([a-z-]+)\/(index\.html)?(\?|#|$)/.exec(came());var a=m&&document.querySelector('.hs a[href^="'+m[1]+'/"]');if(a){nm(a,1);e.viewTransition.finished.then(function(){nm(a,0)})}});
 </script></body></html>
