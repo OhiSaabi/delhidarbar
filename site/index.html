@@ -26,7 +26,9 @@ html,body{background:var(--ink)}
 body{color:var(--white);font-size:17px}
 main{width:var(--w);min-height:100svh;margin:0 auto;display:flex;flex-direction:column;position:relative}
 .hd{height:var(--hh);flex:none;display:grid;place-items:center;view-transition-name:band;background:var(--ink)}
-.hd img{height:calc(var(--hh)*.72);width:auto;max-width:none;view-transition-name:logo}
+.hd .lq{position:relative;display:block;height:calc(var(--hh)*.72);aspect-ratio:688/395;view-transition-name:logo}
+/* liquid logo test: the shader draws over the logo once its first frame is ready; until then, and without WebGL2, the plain logo shows */
+.lq img{display:block;width:100%;height:100%;max-width:none}.lq canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0}.lq.on canvas{opacity:1}.lq.on img{opacity:0}
 /* the five houses: one column, one axis, names in the menu serif */
 .hs{flex:1;display:flex;flex-direction:column;justify-content:center;margin:0 24px;padding:clamp(16px,3svh,32px) 0}
 .hs li+li{border-top:1px solid var(--line2)}
@@ -45,7 +47,7 @@ main{width:var(--w);min-height:100svh;margin:0 auto;display:flex;flex-direction:
 @media(prefers-reduced-motion:no-preference){.hs li{animation:up .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--b,60ms) + var(--d,0ms))}}
 .still .hs li{animation:none}
 /* the opening film: a 2 s chandelier that shrinks onto the chandelier inside the real logo; the page waits under it */
-html.intro .hd img,html.intro .hs li,html.intro .row{opacity:0}
+html.intro .hd .lq,html.intro .hs li,html.intro .row{opacity:0}
 html.intro .hs li{animation:none}
 .seen .hs li{--b:0ms}
 .seen .row{animation:fi .4s var(--ease-out) 160ms both}
@@ -323,7 +325,7 @@ dialog.out{pointer-events:none}
    count, and grows leftwards into that room. The room is an invisible line of zero height under the price. */
 .wc .wp{text-align:right}
 .wc .wp::after{content:"00,00";display:block;height:0;overflow:hidden;visibility:hidden}
-</style></head><body><div class="film" aria-hidden="true"><div class="fw"><video muted playsinline preload="auto" disablepictureinpicture disableremoteplayback></video><img alt=""></div></div><main><div class="hd"><img src="img/logo_DD_mustard.svg" alt="Delhi Darbar, Experience Wow!!"></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+</style></head><body><div class="film" aria-hidden="true"><div class="fw"><video muted playsinline preload="auto" disablepictureinpicture disableremoteplayback></video><img alt=""></div></div><main><div class="hd"><span class="lq"><img src="img/logo_DD_real.webp" width="688" height="395" alt="Delhi Darbar, Experience Wow!!"><canvas aria-hidden="true"></canvas></span></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
 function getL(){try{return localStorage.ddl||'en'}catch(e){return'en'}}function putL(l){try{localStorage.ddl=l}catch(e){}}
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -351,6 +353,63 @@ function came(){var a=window.navigation&&navigation.activation;return a&&a.from&
 function ptm(){var p=window.DD&&DD.p;return p&&p.on&&p.min_eur>0?p.min_eur.toFixed(2).replace('.',',')+'\u00a0€':''}
 function unmorph(){[].forEach.call(document.querySelectorAll('[style*="view-transition-name"]'),function(e){if(/^(word|name)$/.test(e.style.viewTransitionName))e.style.viewTransitionName=''})}
 addEventListener('pageshow',function(e){if(e.persisted&&!window.VT)unmorph()});
+/* Liquid logo test, 27 Nov 2026. The front page logo gets a slow liquid light that runs over its own colours:
+   the white letters stay white, the mustard arch stays mustard, the outline is the logo file's own, pixel for pixel.
+   The shader is adapted from paper-design/liquid-logo, https://github.com/paper-design/liquid-logo
+   Licence: PolyForm Shield License 1.0.0, https://polyformproject.org/licenses/shield/1.0.0 (full text in licences/).
+   Changes made here: colours come from the logo pixel under the light, not a fixed chrome pair, and one light band
+   runs over all three colour channels (no colour split, so the mustard never turns pink or green); thin strokes get less
+   light and the Experience Wow!! line none; the outline comes from the
+   logo's alpha, not from the bevel map; the bevel map is made ahead of time (tools/make_bevel.py); the light is mixed
+   with the logo by AMOUNT (rough 21: strong, 1, Saabi 28 Nov 2026 "C, strong light"; ?soft gives .55, ?off none); a reduced motion guest gets one still frame. If WebGL2 is missing the plain logo stays. */
+(function(){var S=document.querySelector('.lq');if(!S)return;
+var I=S.querySelector('img'),C=S.querySelector('canvas'),done,ok=new Promise(function(r){done=r});window.lqReady=ok;
+var AMOUNT=/[?&]soft\b/.test(location.search)?.55:/[?&]off\b/.test(location.search)?0:1,SPEED=.2;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var gl=C.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false});if(!gl||AMOUNT==0)return done();
+var VS='#version 300 es\nprecision mediump float;in vec2 a_position;out vec2 vUv;void main(){vUv=.5*(a_position+1.);gl_Position=vec4(a_position,0.,1.);}';
+var FS='#version 300 es\nprecision mediump float;in vec2 vUv;out vec4 fragColor;uniform sampler2D u_logo;uniform sampler2D u_bevel;uniform float u_time;uniform float u_ratio;uniform float u_patternScale;uniform float u_refraction;uniform float u_patternBlur;uniform float u_liquid;uniform float u_amount;\n'+
+'#define PI 3.14159265358979323846\n'+
+'vec3 mod289(vec3 x){return x-floor(x*(1./289.))*289.;}vec2 mod289(vec2 x){return x-floor(x*(1./289.))*289.;}vec3 permute(vec3 x){return mod289(((x*34.)+1.)*x);}'+
+'float snoise(vec2 v){const vec4 C=vec4(0.211324865405187,0.366025403784439,-0.577350269189626,0.024390243902439);vec2 i=floor(v+dot(v,C.yy));vec2 x0=v-i+dot(i,C.xx);vec2 i1;i1=(x0.x>x0.y)?vec2(1.,0.):vec2(0.,1.);vec4 x12=x0.xyxy+C.xxzz;x12.xy-=i1;i=mod289(i);vec3 p=permute(permute(i.y+vec3(0.,i1.y,1.))+i.x+vec3(0.,i1.x,1.));vec3 m=max(0.5-vec3(dot(x0,x0),dot(x12.xy,x12.xy),dot(x12.zw,x12.zw)),0.);m=m*m;m=m*m;vec3 x=2.*fract(p*C.www)-1.;vec3 h=abs(x)-0.5;vec3 ox=floor(x+0.5);vec3 a0=x-ox;m*=1.79284291400159-0.85373472095314*(a0*a0+h*h);vec3 g;g.x=a0.x*x0.x+h.x*x0.y;g.yz=a0.yz*x12.xz+h.yz*x12.yw;return 130.*dot(m,g);}'+
+'vec2 rotate(vec2 uv,float th){return mat2(cos(th),sin(th),-sin(th),cos(th))*uv;}'+
+'float get_color_channel(float c1,float c2,float stripe_p,vec3 w,float extra_blur,float b){float ch=c2;float border=0.;float blur=u_patternBlur+extra_blur;ch=mix(ch,c1,smoothstep(.0,blur,stripe_p));border=w[0];ch=mix(ch,c2,smoothstep(border-blur,border+blur,stripe_p));b=smoothstep(.2,.8,b);border=w[0]+.4*(1.-b)*w[1];ch=mix(ch,c1,smoothstep(border-blur,border+blur,stripe_p));border=w[0]+.5*(1.-b)*w[1];ch=mix(ch,c2,smoothstep(border-blur,border+blur,stripe_p));border=w[0]+w[1];ch=mix(ch,c1,smoothstep(border-blur,border+blur,stripe_p));float gradient_t=(stripe_p-w[0]-w[1])/w[2];float gradient=mix(c1,c2,smoothstep(0.,1.,gradient_t));ch=mix(ch,gradient,smoothstep(border-blur,border+blur,stripe_p));return ch;}'+
+'void main(){vec2 img_uv=vec2(vUv.x,1.-vUv.y);vec4 logo=texture(u_logo,img_uv);float a=logo.a;if(a<.004){fragColor=vec4(0.);return;}vec3 base=logo.rgb/a;'+
+'vec2 uv=vUv;uv.y=1.-uv.y;uv.x*=u_ratio;float diagonal=uv.x-uv.y;float t=.001*u_time;float edge=texture(u_bevel,img_uv).r;float e0=edge;'+
+'vec2 grad_uv=uv;grad_uv-=.5;float dist=length(grad_uv+vec2(0.,.2*diagonal));grad_uv=rotate(grad_uv,(.25-.2*diagonal)*PI);float bulge=pow(1.8*dist,1.2);bulge=1.-bulge;bulge*=pow(uv.y,.3);'+
+'float cycle_width=u_patternScale;float thin_strip_1_ratio=.12/cycle_width*(1.-.4*bulge);float thin_strip_2_ratio=.07/cycle_width*(1.+.4*bulge);float wide_strip_ratio=(1.-thin_strip_1_ratio-thin_strip_2_ratio);float thin_strip_1_width=cycle_width*thin_strip_1_ratio;float thin_strip_2_width=cycle_width*thin_strip_2_ratio;'+
+'float noise=snoise(uv-t);edge+=(1.-edge)*u_liquid*noise;float refr=0.;refr+=(1.-bulge);refr=clamp(refr,0.,1.);float dir=grad_uv.x;dir+=diagonal;dir-=2.*noise*diagonal*(smoothstep(0.,1.,edge)*smoothstep(1.,0.,edge));bulge*=clamp(pow(uv.y,.1),.3,1.);dir*=(.1+(1.1-edge)*bulge);dir*=smoothstep(1.,.7,edge);dir+=.18*(smoothstep(.1,.2,uv.y)*smoothstep(.4,.2,uv.y));dir+=.03*(smoothstep(.1,.2,1.-uv.y)*smoothstep(.4,.2,1.-uv.y));dir*=(.5+.5*pow(uv.y,2.));dir*=cycle_width;dir-=t;'+
+'float refr_r=refr;refr_r+=.03*bulge*noise;float refr_b=1.3*refr;refr_r+=5.*(smoothstep(-.1,.2,uv.y)*smoothstep(.5,.1,uv.y))*(smoothstep(.4,.6,bulge)*smoothstep(1.,.4,bulge));refr_r-=diagonal;refr_b+=(smoothstep(0.,.4,uv.y)*smoothstep(.8,.1,uv.y))*(smoothstep(.4,.6,bulge)*smoothstep(.8,.4,bulge));refr_b-=.2*edge;refr_r*=u_refraction;refr_b*=u_refraction;'+
+'vec3 w=vec3(thin_strip_1_width,thin_strip_2_width,wide_strip_ratio);w[1]-=.02*smoothstep(.0,1.,edge+bulge);'+
+'float s=get_color_channel(1.,0.,mod(dir,1.),w,0.01/(1.-diagonal),bulge);vec3 col=mix(base*.5,mix(base,vec3(1.),.4),s);'+
+'float k=u_amount*mix(.35,1.,smoothstep(.15,.5,1.-e0))*(1.-smoothstep(.88,.91,img_uv.y));'+
+'col=mix(base,col,k);fragColor=vec4(col*a,a);}';
+function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(o));return null}return o}
+var v=sh(gl.VERTEX_SHADER,VS),f=sh(gl.FRAGMENT_SHADER,FS),P=gl.createProgram();if(!v||!f)return done();
+gl.attachShader(P,v);gl.attachShader(P,f);gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS))return done();gl.useProgram(P);
+var U={};['u_logo','u_bevel','u_time','u_ratio','u_patternScale','u_refraction','u_patternBlur','u_liquid','u_amount'].forEach(function(n){U[n]=gl.getUniformLocation(P,n)});
+var B=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,B);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+var L=gl.getAttribLocation(P,'a_position');gl.enableVertexAttribArray(L);gl.vertexAttribPointer(L,2,gl.FLOAT,false,0,0);
+gl.uniform1f(U.u_ratio,688/395);gl.uniform1f(U.u_patternScale,2);gl.uniform1f(U.u_refraction,.012);gl.uniform1f(U.u_patternBlur,.005);gl.uniform1f(U.u_liquid,.07);gl.uniform1f(U.u_amount,AMOUNT);
+function tex(unit,img){var x=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,x);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img)}
+function size(){var r=S.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.round(r.width*d),h=Math.round(r.height*d);
+  if(w&&h&&(C.width!=w||C.height!=h)){C.width=w;C.height=h;gl.viewport(0,0,w,h)}}
+var E=new Image();E.src=I.src.replace(/logo_DD_real\.webp$/,'logo_DD_bevel.png');
+var T=0,last=0,first=1,run=0;
+function frame(now){if(!run)return;T+=(now-last)*SPEED;last=now;size();gl.uniform1f(U.u_time,T);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  if(first){first=0;S.classList.add('on');S.dataset.ready=Math.round(performance.now());done()}if(!rm)requestAnimationFrame(frame)}
+function start(){if(run)return;run=1;last=performance.now();requestAnimationFrame(frame)}
+function pause(){run=0}
+Promise.all([I.decode?I.decode():0,E.decode?E.decode():0]).then(function(){
+  try{tex(0,I);tex(1,E)}catch(e){return done()}gl.uniform1i(U.u_logo,0);gl.uniform1i(U.u_bevel,1);
+  if(rm){T=4000;run=1;frame(performance.now());run=0;return}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting?start():pause()}).observe(S);else start();
+  addEventListener('pagehide',pause);addEventListener('pageshow',function(e){if(e.persisted)start()})
+},done);
+C.addEventListener('webglcontextlost',function(e){e.preventDefault();pause();S.classList.remove('on')})})();
 var T={en:{h:'Our restaurants',loc:'Use my location',m:'The live site opens the closest restaurant.'},es:{h:'Nuestros restaurantes',loc:'Usar mi ubicación',m:'La web real abre el restaurante más cercano.'}},L=getL(),said=0;
 function draw(){document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[L][e.dataset.t]});document.getElementById('msg').textContent=said?T[L].m:'';document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l==L)})}
 document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){L=b.dataset.l;putL(L);draw()}});document.getElementById('loc').onclick=function(){said=1;draw()};draw();
@@ -364,7 +423,7 @@ addEventListener('pageshow',function(e){if(e.persisted)document.querySelectorAll
 // outer candle centres 172.4 and 529.4, mean flame tip 487 in the film; 706.5 and 887, mean flame tip 76 in the logo.
 (function(){var d=document.documentElement;if(!d.classList.contains('filmon')){var x=document.querySelector('.film');if(x)x.remove();return}
 try{sessionStorage.ddfilm='1'}catch(e){}
-var F=document.querySelector('.film'),W=F.querySelector('.fw'),V=W.querySelector('video'),P=W.querySelector('img'),G=document.querySelector('.hd img'),rm=d.classList.contains('rm'),st=0,go=0,an=[],ga=null,tm=[];
+var F=document.querySelector('.film'),W=F.querySelector('.fw'),V=W.querySelector('video'),P=W.querySelector('img'),G=document.querySelector('.hd .lq'),rm=d.classList.contains('rm'),st=0,go=0,an=[],ga=null,tm=[];
 function later(f,ms){tm.push(setTimeout(f,ms))}
 function stop(){tm.forEach(clearTimeout);tm=[]}
 function wave(){d.classList.remove('intro');d.classList.add('seen')}
@@ -377,7 +436,7 @@ F.addEventListener('click',skip);addEventListener('keydown',skip);
 later(function(){if(!go)skip()},1200);later(skip,4000);
 if(rm){P.src='img/chandelier.jpg';(P.decode?P.decode():Promise.resolve()).then(function(){if(st)return;go=1;
   later(function(){if(st)return;st=1;F.animate([{opacity:1},{opacity:0}],{duration:500,easing:'ease',fill:'forwards'});wave();all(500);later(finish,520)},900)},skip);return}
-function land(){Promise.resolve(G.decode?G.decode():0).catch(function(){}).then(function(){if(st)return;
+function land(){Promise.resolve(window.lqReady).catch(function(){}).then(function(){if(st)return;
   var ms=Math.max(250,(V.duration||2)*1000-V.currentTime*1000),g=G.getBoundingClientRect(),w=W.getBoundingClientRect(),lw=g.width||g.height*1000/574.1,
       s=.1805*lw/(357/704*w.width),dx=g.left+.79675*lw-(w.left+350.9/704*w.width),dy=g.top+76/574.1*g.height-(w.top+487/1280*w.height);
   an.push(W.animate([{transform:'none'},{transform:'translate('+dx+'px,'+dy+'px) scale('+s+')'}],{duration:ms,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}));
