@@ -46,17 +46,25 @@ main{width:var(--w);min-height:100svh;margin:0 auto;display:flex;flex-direction:
 .hs li:nth-child(1){--d:0ms;--y:12px}.hs li:nth-child(2){--d:55ms;--y:11px}.hs li:nth-child(3){--d:100ms;--y:10px}.hs li:nth-child(4){--d:135ms;--y:9px}.hs li:nth-child(5){--d:160ms;--y:8px}
 @media(prefers-reduced-motion:no-preference){.hs li{animation:up .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--b,60ms) + var(--d,0ms))}}
 .still .hs li{animation:none}
-/* the opening film: a 2 s chandelier that shrinks onto the chandelier inside the real logo; the page waits under it */
+/* the opening film (rough 22): the logo assembles itself from its own pieces, 3D Jutsu, 1.53 s; the page waits under it */
 html.intro .hd .lq,html.intro .hs li,html.intro .row{opacity:0}
+html.intro .hs,html.intro .row{pointer-events:none}
 html.intro .hs li{animation:none}
 .seen .hs li{--b:0ms}
 .seen .row{animation:fi .4s var(--ease-out) 160ms both}
+/* after the film the houses come in as a short wave, 1.70 to 2.00 s: delays 0, 30, 55, 75, 90 ms, 0.21 s each; the row 60 ms later */
+.hs li:nth-child(1){--e:0ms}.hs li:nth-child(2){--e:30ms}.hs li:nth-child(3){--e:55ms}.hs li:nth-child(4){--e:75ms}.hs li:nth-child(5){--e:90ms}
+@media(prefers-reduced-motion:no-preference){.seen.fx .hs li{animation:up .21s cubic-bezier(.22,1,.36,1) both;animation-delay:var(--e,0ms)}}
+.seen.fx .row{animation:fi .24s var(--ease-out) 60ms both}
 .film{display:none}
 html.filmon .film{display:block;position:fixed;inset:0;z-index:10;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}
-/* the film's own black decodes 1 to 2 levels above the page black on some screens; a soft oval edge melts it into the page so no box shows, full size or shrunk */
-.fw{position:absolute;top:0;left:50%;height:100%;aspect-ratio:704/1280;translate:-50% 0;transform-origin:49.84% 38.05%;-webkit-mask-image:radial-gradient(closest-side,#000 70%,transparent);mask-image:radial-gradient(closest-side,#000 70%,transparent)}
-.fw>*{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
-.fw img,.rm .fw video{display:none}.rm .fw img{display:block}
+/* the script sizes the film box so its last frame sits exactly on the big logo; the edges feather into the page black, so on a wide screen no box shows */
+.fw{position:absolute;left:0;top:0;width:100%;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 3%,#000 97%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent),linear-gradient(transparent,#000 3%,#000 97%,transparent);mask-composite:intersect}
+.fw video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:fill}
+/* the handover: the logo band lies above the film for a moment, so the real logo can take the film's place */
+.lift .hd{position:relative;z-index:11;background:none}
+/* the strong light waits until the logo has landed at the top */
+.lq.hold canvas{opacity:0}.lq.hold img{opacity:1}
 @media(max-height:700px){.hs b{font-size:26px}.hs span{font-size:14px;margin-top:4px}}
 @media(max-width:340px){.hs b{font-size:26px}}
 /* Theme A, chosen by Saabi on 26 Nov 2026 ("Theme A"). Laid last on every page, so it wins over app.css and page.css.
@@ -325,7 +333,7 @@ dialog.out{pointer-events:none}
    count, and grows leftwards into that room. The room is an invisible line of zero height under the price. */
 .wc .wp{text-align:right}
 .wc .wp::after{content:"00,00";display:block;height:0;overflow:hidden;visibility:hidden}
-</style></head><body><div class="film" aria-hidden="true"><div class="fw"><video muted playsinline preload="auto" disablepictureinpicture disableremoteplayback></video><img alt=""></div></div><main><div class="hd"><span class="lq"><img src="img/logo_DD_real.webp" width="688" height="395" alt="Delhi Darbar, Experience Wow!!"><canvas aria-hidden="true"></canvas></span></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+</style></head><body><div class="film" aria-hidden="true"><div class="fw"><video muted playsinline preload="auto" disablepictureinpicture disableremoteplayback></video></div></div><main><div class="hd"><span class="lq"><img src="img/logo_DD_real.webp" width="688" height="395" alt="Delhi Darbar, Experience Wow!!"><canvas aria-hidden="true"></canvas></span></div><h1 class="vh" data-t="h"></h1><ul class="hs"><li style="--i:0"><a href="costa-adeje/index.html"><b>Costa Adeje</b><span>Avenida Ernesto Sarti 147</span></a></li><li style="--i:1"><a href="puerto-de-la-cruz/index.html"><b>Puerto de la Cruz</b><span>Calle Retama 3</span></a></li><li style="--i:2"><a href="puerto-de-santiago/index.html"><b>Puerto de Santiago</b><span>Avenida Marítima 15A</span></a></li><li style="--i:3"><a href="santa-cruz/index.html"><b>Santa Cruz de Tenerife</b><span>Avenida Francisco La Roche 31</span></a></li><li style="--i:4"><a href="la-laguna/index.html"><b>La Laguna</b><span>Calle Herradores 73</span></a></li></ul><div class="row"><button class="loc" id="loc" data-t="loc"></button><div class="lang" role="group" aria-label="Language"><button data-l="en" lang="en" aria-label="English">EN</button><button data-l="es" lang="es" aria-label="Español">ES</button></div></div><p class="msg" id="msg" role="status"></p></main><script>function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
 function getL(){try{return localStorage.ddl||'en'}catch(e){return'en'}}function putL(l){try{localStorage.ddl=l}catch(e){}}
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -395,11 +403,11 @@ function tex(unit,img){var x=gl.createTexture();gl.activeTexture(gl.TEXTURE0+uni
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
   gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img)}
-function size(){var r=S.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2),w=Math.round(r.width*d),h=Math.round(r.height*d);
+function size(){var d=Math.min(devicePixelRatio||1,2),w=Math.round(S.offsetWidth*d),h=Math.round(S.offsetHeight*d);/* layout size, so a moving logo does not resize the canvas every frame */
   if(w&&h&&(C.width!=w||C.height!=h)){C.width=w;C.height=h;gl.viewport(0,0,w,h)}}
 var E=new Image();E.src=I.src.replace(/logo_DD_real\.webp$/,'logo_DD_bevel.png');
-var T=0,last=0,first=1,run=0;
-function frame(now){if(!run)return;T+=(now-last)*SPEED;last=now;size();gl.uniform1f(U.u_time,T);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+var T=0,last=0,first=1,run=0,H=document.documentElement;
+function frame(now){if(!run)return;if(!first&&H.classList.contains('filmon')){last=now;return requestAnimationFrame(frame)}/* rough 22: the light waits while the opening film plays */T+=(now-last)*SPEED;last=now;size();gl.uniform1f(U.u_time,T);gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   if(first){first=0;S.classList.add('on');S.dataset.ready=Math.round(performance.now());done()}if(!rm)requestAnimationFrame(frame)}
 function start(){if(run)return;run=1;last=performance.now();requestAnimationFrame(frame)}
 function pause(){run=0}
@@ -417,35 +425,42 @@ document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function
 function nm(a,on){var b=a&&a.querySelector('b');if(b)b.style.viewTransitionName=on?'name':''}
 document.querySelectorAll('.hs a').forEach(function(a){a.addEventListener('click',function(){nm(a,1)})});
 addEventListener('pageshow',function(e){if(e.persisted)document.querySelectorAll('.hs a').forEach(function(a){nm(a,0)})});
-// the opening film: plays once per visit, muted; a tap or any key skips it. At 1.2 s the film shrinks so its
-// chandelier lands on the chandelier inside the real logo, the film fades as the logo comes in, then the houses wave in.
-// Anchors are measured on the film's last frame (video px, 704 x 1280) and on the logo drawing (1000 x 574.1):
-// outer candle centres 172.4 and 529.4, mean flame tip 487 in the film; 706.5 and 887, mean flame tip 76 in the logo.
+// the opening film (rough 22): plays once per visit, muted; a tap or any key skips it. The logo's own pieces fly in and lock at
+// 1.12 s (img/assemble.mp4: 3D Jutsu, 780 x 1688, 30 fps, 46 frames, the last 12 the finished logo). The film box is sized so
+// its last frame sits exactly on the big logo: hero width hw = min(vw x .76, 440), centred at vh x .46; in the film the logo is
+// .76 of the film width and its centre is 1.30983 hw below the film top. At 1.2 s the real logo takes the film's place (same
+// pixels), at 1.5 s it rises to the top (0.32 s), at 1.7 s the houses wave in, at 1.82 s the strong light comes on; all still by 2.0 s.
 (function(){var d=document.documentElement;if(!d.classList.contains('filmon')){var x=document.querySelector('.film');if(x)x.remove();return}
 try{sessionStorage.ddfilm='1'}catch(e){}
-var F=document.querySelector('.film'),W=F.querySelector('.fw'),V=W.querySelector('video'),P=W.querySelector('img'),G=document.querySelector('.hd .lq'),rm=d.classList.contains('rm'),st=0,go=0,an=[],ga=null,tm=[];
+var F=document.querySelector('.film'),W=F.querySelector('.fw'),V=W.querySelector('video'),G=document.querySelector('.hd .lq'),C=G.querySelector('canvas'),rm=d.classList.contains('rm'),st=0,go=0,tm=[],an=[];
 function later(f,ms){tm.push(setTimeout(f,ms))}
 function stop(){tm.forEach(clearTimeout);tm=[]}
 function wave(){d.classList.remove('intro');d.classList.add('seen')}
 function fade(el,ms,from){return el.animate([{opacity:from||0},{opacity:1}],{duration:ms,easing:'cubic-bezier(.23,1,.32,1)',fill:'backwards'})}
 function all(ms){fade(G,ms);document.querySelectorAll('.hs li,.row').forEach(function(e){fade(e,ms)})}
-function finish(){if(st==2)return;st=2;stop();removeEventListener('keydown',skip);d.classList.remove('filmon');V.pause();V.removeAttribute('src');F.remove()}
-function skip(){if(st)return;st=1;stop();var o=+getComputedStyle(G).opacity||0;an.forEach(function(a){a.pause()});if(ga)ga.cancel();F.style.pointerEvents='none';
-  F.animate([{opacity:1},{opacity:0}],{duration:150,easing:'ease-out',fill:'forwards'});wave();if(rm)all(200);else fade(G,200,o);later(finish,170)}
+function place(){var vw=innerWidth,vh=innerHeight,hw=Math.min(vw*.76,440),w=hw/.76,h=w*1688/780;
+  W.style.cssText='width:'+w+'px;height:'+h+'px;left:'+(vw-w)/2+'px;top:'+(vh*.46-hw*1.30983)+'px'}
+function finish(){if(st==3)return;st=3;removeEventListener('keydown',skip);removeEventListener('resize',place);d.classList.remove('filmon','lift');V.pause();V.removeAttribute('src');F.remove()}
+function light(){Promise.resolve(window.lqReady).catch(function(){}).then(function(){
+  if(!G.classList.contains('on'))return G.classList.remove('hold');
+  var a=C.animate([{opacity:0},{opacity:1}],{duration:180,easing:'cubic-bezier(.23,1,.32,1)',fill:'forwards'});
+  a.finished.then(function(){G.classList.remove('hold');a.cancel()},function(){G.classList.remove('hold')})})}
+function skip(){if(st)return;st=2;stop();F.style.pointerEvents='none';
+  F.animate([{opacity:1},{opacity:0}],{duration:150,easing:'ease-out',fill:'forwards'});wave();fade(G,200);later(light,200);later(finish,170)}
+function hand(){if(st)return;st=1;F.style.pointerEvents='none';d.classList.add('lift');
+  var r=G.getBoundingClientRect(),vw=innerWidth,vh=innerHeight,hw=Math.min(vw*.76,440),
+      H='translate('+(vw/2-r.left-r.width/2)+'px,'+(vh*.46-r.top-r.height/2)+'px) scale('+hw/r.width+')';
+  an.push(G.animate([{opacity:0},{opacity:1}],{duration:120,easing:'linear',fill:'both'}));
+  an.push(G.animate([{transform:H},{transform:'none'}],{duration:320,delay:300,easing:'cubic-bezier(.77,0,.175,1)',fill:'backwards'}));
+  F.animate([{opacity:1},{opacity:0}],{duration:200,delay:80,easing:'linear',fill:'forwards'});
+  later(finish,290);later(wave,500);later(light,620)}
+if(rm){F.remove();d.classList.remove('filmon');wave();all(500);return}
+d.classList.add('fx');G.classList.add('hold');place();addEventListener('resize',place);
 F.addEventListener('click',skip);addEventListener('keydown',skip);
 later(function(){if(!go)skip()},1200);later(skip,4000);
-if(rm){P.src='img/chandelier.jpg';(P.decode?P.decode():Promise.resolve()).then(function(){if(st)return;go=1;
-  later(function(){if(st)return;st=1;F.animate([{opacity:1},{opacity:0}],{duration:500,easing:'ease',fill:'forwards'});wave();all(500);later(finish,520)},900)},skip);return}
-function land(){Promise.resolve(window.lqReady).catch(function(){}).then(function(){if(st)return;
-  var ms=Math.max(250,(V.duration||2)*1000-V.currentTime*1000),g=G.getBoundingClientRect(),w=W.getBoundingClientRect(),lw=g.width||g.height*1000/574.1,
-      s=.1805*lw/(357/704*w.width),dx=g.left+.79675*lw-(w.left+350.9/704*w.width),dy=g.top+76/574.1*g.height-(w.top+487/1280*w.height);
-  an.push(W.animate([{transform:'none'},{transform:'translate('+dx+'px,'+dy+'px) scale('+s+')'}],{duration:ms,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}));
-  an.push(W.animate([{opacity:1},{opacity:0}],{duration:350,delay:ms-350,easing:'ease-in',fill:'forwards'}));
-  ga=G.animate([{opacity:0},{opacity:1}],{duration:350,delay:ms-350,easing:'ease-out',fill:'backwards'});
-  later(wave,ms-100);later(finish,ms+30)})}
-function watch(){var t=V.currentTime;if(st)return;if(t>=1.2||V.ended)return land();
+function watch(){if(st)return;if(V.currentTime>=1.2||V.ended)return hand();
   if(V.requestVideoFrameCallback)V.requestVideoFrameCallback(watch);else requestAnimationFrame(watch)}
-V.addEventListener('playing',function(){if(go)return;go=1;watch()});
-V.src='img/chandelier.mp4';var p=V.play();if(p&&p.catch)p.catch(skip)})();
+V.addEventListener('playing',function(){if(go)return;go=1;watch()});V.addEventListener('ended',hand);
+V.src='img/assemble.mp4';var p=V.play();if(p&&p.catch)p.catch(skip)})();
 addEventListener('pagereveal',function(e){if(!e.viewTransition)return;document.documentElement.classList.add('still');var m=/\/([a-z-]+)\/(index\.html)?(\?|#|$)/.exec(came());var a=m&&document.querySelector('.hs a[href^="'+m[1]+'/"]');if(a){nm(a,1);e.viewTransition.finished.then(function(){nm(a,0)})}});
 </script></body></html>
