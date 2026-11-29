@@ -1,4 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171513"><title>Delhi Darbar Costa Adeje</title><link rel="icon" href="data:,"><link rel="expect" href="#end" blocking="render"><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script><style>@font-face{font-family:Archivo;src:url(../img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><script>/* partner preview only: GitHub Pages cannot run the PHP in api/, so this answers as it would and sends nothing */
+(function(){if(!/\.github\.io$/.test(location.hostname))return;
+var f=window.fetch,C={'la-laguna':'LL','santa-cruz':'SC','puerto-de-la-cruz':'PC','costa-adeje':'CA','puerto-de-santiago':'PS'},O={};
+function n(d){return String(Math.floor(Math.random()*Math.pow(10,d))).padStart(d,'0')}
+window.fetch=function(u,o){var m=String(u).match(/api\/(\w+)\.php/);if(!m)return f.apply(this,arguments);
+var b=JSON.parse(o&&o.body||'{}'),d=new Date(),j={ok:true},r;
+if(m[1]=='order'||m[1]=='book'){r=j.ref=C[b.house]+'-'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+n(4);
+if(m[1]=='order'){j.k=n(8)+n(8);O[r]={t:Date.now(),s:b.how=='co'?['new','acc','rdy','pku']:['new','acc','way','dlv']}}}
+else if(m[1]=='status'){r=O[b.ref];j.step=r?r.s[Math.min(3,Math.floor((Date.now()-r.t)/3e4))]:'new'}
+else if(m[1]=='places')j.g=0;
+else if(m[1]=='quote')j.far=false;
+return Promise.resolve(new Response(JSON.stringify(j),{headers:{'Content-Type':'application/json'}}))};
+new MutationObserver(function(){document.querySelectorAll('.ref').forEach(function(e){var s=e.nextElementSibling;if(s&&s.dataset.pv)return;s=document.createElement('p');s.dataset.pv=1;s.style.color='var(--soft)';s.textContent=document.documentElement.lang=='es'?'Referencia de ejemplo. Es un boceto y no se ha enviado nada.':'Sample reference. This is a rough and nothing was sent.';e.after(s)})}).observe(document.documentElement,{childList:true,subtree:true})})();
+</script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#171513"><title>Delhi Darbar Costa Adeje</title><link rel="icon" href="data:,"><link rel="expect" href="#end" blocking="render"><script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script><style>@font-face{font-family:Archivo;src:url(../img/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ink:#171513;--lift:#211e1b;--paper:#FFFFFF;--text:#171513;--soft:#57524C;--must:#D8A31E;--white:#FBFAF8;--dim:#C6C0B8;--line:#E4E2DF;--line2:#3a3530;--serif:Archivo,system-ui,sans-serif;--sans:Archivo,system-ui,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;font:400 18px/1.5 var(--sans);background:var(--ink);color:var(--white)}
 img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}ul{list-style:none;margin:0;padding:0}h1,h2,h3,p{margin:0}
@@ -21,7 +34,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;text-wrap:bala
 @keyframes vo{to{opacity:0}}@keyframes vi{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-property:opacity,color,background-color,border-color,box-shadow!important;animation:none!important}}
 :root{--hh:clamp(92px,15svh,150px);--w:min(100vw,430px);--x:calc((100vw - var(--w))/2);--sl:72px;--bar:76px}
-html{background:#fff;overflow-x:clip}body{background:#fff;color:var(--ink);overflow-x:clip}
+html{background:#fff;overflow-x:clip;scroll-padding:calc(var(--sl) + 12px) 0 calc(var(--bar) + 12px + env(safe-area-inset-bottom))}body{background:#fff;color:var(--ink);overflow-x:clip}
 .col{width:var(--w);margin:0 auto;position:relative}
 .hd{position:fixed;z-index:30;top:0;left:var(--x);width:var(--w);height:var(--h,var(--sl));background:var(--ink);color:var(--dim);display:grid;grid-template-columns:60px 1fr 60px;align-items:center;justify-items:center;view-transition-name:band}
 .hd .lo{display:grid;place-items:center;height:100%}.hd img{height:calc(var(--h,var(--sl))*.72);width:auto;max-width:none;view-transition-name:logo}
@@ -38,11 +51,11 @@ h2{font:400 42px/1.08 var(--serif)}
 .in2 .hd{--h:var(--sl)}.in2 main{padding:calc(var(--sl) + 30px) 24px calc(var(--bar) + 48px);min-height:100svh}
 h1.t{font:400 42px/1.06 var(--serif)}.at{color:var(--soft);margin-top:4px}
 .chips{display:grid;gap:8px}.chips button{min-height:48px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d;transition:background .2s,color .2s;font-variant-numeric:tabular-nums}.chips button[aria-pressed=true]{background:var(--ink);color:var(--white);box-shadow:none}
-.q4{grid-template-columns:repeat(4,1fr)}.q7{grid-template-columns:repeat(7,1fr);gap:5px}.q2{grid-template-columns:1fr 1fr}@media(max-width:383px){.q7{grid-template-columns:repeat(4,1fr);gap:8px}}.wh{grid-template-columns:1.35fr 1fr}.py{grid-template-columns:1fr 1.5fr}.q4.tq{grid-template-columns:1fr 1fr}@media(max-width:340px){.py{grid-template-columns:1fr}.q4{grid-template-columns:repeat(3,1fr)}.wh{grid-template-columns:1fr}}
+.q4{grid-template-columns:repeat(4,1fr)}.q7{grid-template-columns:repeat(7,1fr);gap:5px}.q2{grid-template-columns:1fr 1fr}@media(max-width:383px){.q7{grid-template-columns:repeat(4,1fr);gap:8px}}.wh{grid-template-columns:1.35fr 1fr}.py{grid-template-columns:1fr 1.5fr}.q4.tq{grid-template-columns:repeat(4,1fr)}@media(max-width:340px){.py{grid-template-columns:1fr}.q4{grid-template-columns:repeat(3,1fr)}.wh{grid-template-columns:1fr}}
 fieldset{border:0;margin:0;padding:0;min-width:0}.fl{display:block;margin-top:30px}.fl>legend,.fl>.lb{display:block;font:400 21px/1.2 var(--serif);padding:0;margin-bottom:12px}
 .fl input,.fl textarea,.fl select{display:block;width:100%;min-height:50px;border:0;border-bottom:1.5px solid #8b857d;border-radius:0;background:#fff;padding:0;font:400 18px/1.4 var(--sans);color:var(--ink)}.fl textarea{padding-top:12px;min-height:76px;resize:none}.fl input:focus,.fl textarea:focus{outline:0;border-bottom:2.5px solid var(--must)}.fl ::placeholder{color:#736d66;opacity:1}
 .fl+.fl.tight{margin-top:22px}.dt{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:50px;border-bottom:1.5px solid #8b857d;font-size:18px}.dt svg{width:22px;height:22px;fill:none;stroke:var(--soft);stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.dt input{position:absolute;inset:0;opacity:0;min-height:100%;cursor:pointer}.dt:focus-within{border-bottom:2.5px solid var(--must)}
-.fe{display:block;color:#9b1c1c;font:500 16px/1.4 var(--sans);margin-top:10px}.fl.bad input,.fl.bad textarea,.fl.bad .dt{border-bottom-color:#9b1c1c}.fl.bad .chips button{box-shadow:inset 0 0 0 1.5px #9b1c1c}.priv{color:var(--soft);font-size:16px;margin-top:30px}.priv button{display:inline;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:var(--ink)}.bar.one{grid-template-columns:1fr}.hint{color:var(--soft);margin-top:12px}.fl.bad .hint{color:#9b1c1c;font-weight:500}
+.fe{display:block;color:#9b1c1c;font:500 16px/1.4 var(--sans);margin-top:10px}.fe:empty{display:none}.fl.bad input,.fl.bad textarea,.fl.bad .dt{border-bottom-color:#9b1c1c}.fl.bad .chips button{box-shadow:inset 0 0 0 1.5px #9b1c1c}.priv{color:var(--soft);font-size:16px;margin-top:30px}.priv button{display:inline;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:var(--ink)}.bar.one{grid-template-columns:1fr}.hint{color:var(--soft);margin-top:12px}.fl.bad .hint{color:#9b1c1c;font-weight:500}
 .w{display:inline-block;animation:wr .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*90ms)}@keyframes wr{from{opacity:0;transform:translateY(5px)}}
 
 .top{margin-bottom:22px}.top .w2{margin-top:20px;text-wrap:balance}
@@ -315,13 +328,86 @@ dialog.out{pointer-events:none}
    count, and grows leftwards into that room. The room is an invisible line of zero height under the price. */
 .wc .wp{text-align:right}
 .wc .wp::after{content:"00,00";display:block;height:0;overflow:hidden;visibility:hidden}
+
+/* points parked: the Book tile is the only one left after Order, so it runs full width */
+.tiles .tile:nth-child(2):last-child{grid-column:1/-1;min-height:112px}
+/* phone country chips + number, tip, time roll (r23 smart round) */
+.cc{grid-template-columns:repeat(4,1fr);gap:6px}
+.cc button,.cc .more{padding:0 4px;font-size:15px;white-space:nowrap}
+.more{position:relative;display:flex;align-items:center;justify-content:center;gap:4px;min-height:48px;border-radius:24px;box-shadow:inset 0 0 0 1.5px #8b857d}
+.more i{font-style:normal}
+.more svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5}
+.more.on{background:var(--white);color:var(--ink);box-shadow:none}
+.more select{position:absolute;inset:0;width:100%;height:100%;min-height:0;opacity:0;font-size:16px;cursor:pointer;border:0}
+.more select option{color:var(--ink);background:var(--white)}
+.more:focus-within{outline:3px solid var(--must);outline-offset:3px}
+.tw{display:flex;align-items:center;gap:8px;border-bottom:1.5px solid #8b857d}
+.fl .tw input,.fl .tw input:focus{border-bottom:0;flex:1;min-width:0}
+.tw:focus-within{border-bottom:2.5px solid var(--must)}
+.tw b{font-weight:400;color:var(--soft);font-variant-numeric:tabular-nums}
+.cc+.tw{margin-top:12px}
+.bad .tw{border-bottom-color:#F26B6B}
+.fl.bad .cc button{box-shadow:inset 0 0 0 1.5px #8b857d}
+.fl.bad .cc button[aria-pressed=true]{box-shadow:none}
+.fl.bad .ds button{box-shadow:inset 0 0 0 1.5px #F26B6B}
+.tv{margin-top:12px}
+.fl>legend small,.fl>.lb small{font-size:15px;font-weight:400;color:var(--soft)}
+@media(pointer:fine){#tc.ds,#l-time .ds{flex-wrap:wrap;margin:0;padding:0;overflow:visible}}
+
+.sg{margin-top:8px;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(251,250,248,.16);overflow:hidden}
+.sg button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:56px;padding:9px 16px;text-align:left;color:var(--white);background:none;border:0;cursor:pointer}
+.sg button+button{box-shadow:inset 0 1px 0 rgba(251,250,248,.1)}
+.sg b{font:500 17px/1.3 var(--sans)}
+.sg small{font:400 14px/1.3 var(--sans);color:var(--soft)}
+.sg button:hover,.sg button:active{background:rgba(216,163,30,.14)}
+.sg button:focus-visible{outline:2px solid var(--must);outline-offset:-2px}
+.sg .osm{display:block;padding:6px 16px 8px;text-align:right;font:400 13px/1.3 var(--sans);color:var(--soft);text-decoration:none}
+.sg .osm:focus-visible{outline:2px solid var(--must);outline-offset:-2px}
+/* Google's credit on its own suggestions: the words exactly, Roboto where the phone has it, white on the dark list (Google's allowed colours) */
+.sg .gm{display:block;padding:6px 16px 8px;text-align:right;font:400 13px/1.3 Roboto,Arial,sans-serif;color:#fff;white-space:nowrap}
+/* rough 23, 29 Nov 2026: desktop. Saabi "Yes, Desktop next". Below 960 px wide nothing here applies, so the phone stays as it is.
+   One site width (1080) for the header and the menu; the house page 880; the forms 560; the pop-up a centred window. */
+
+/* a row that slides sideways has no handle for a mouse, so with a mouse the dates and the naan and rice wrap like the times */
+@media(pointer:fine){#ds.ds,.ws{flex-wrap:wrap;margin-inline:0;padding-inline:0;overflow:visible}}
+
+@media(min-width:960px){
+  /* the back arrow and the language sit on the edges of the site width, the logo stays in the middle */
+  :is(.in2,.hp) .hd{left:0;width:100%;padding-inline:calc((100% - min(100% - 32px,1080px))/2 + 6px)}
+
+  /* menu: all the tabs in one line, the dishes in two columns */
+  main:has(>#list){width:min(100% - 32px,1080px)}
+  /* the nine tabs stay on one line from 960 px: the space around each grows with the window, up to the phone's 10 px */
+  #cats a{padding-inline:clamp(5px,(100% - 900px)/20 + 5px,10px)}
+  main:has(>#list) .tools{max-width:520px}
+  main:has(>#list) .list{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;align-items:start}
+  main:has(>#list) .leg{grid-template-columns:repeat(4,1fr)}
+
+  /* house: order and book side by side */
+  .hp main.col{width:min(100% - 64px,880px)}
+  .tiles .tile.go,.tiles .tile:nth-child(2):last-child{grid-column:auto;min-height:188px}
+  .tiles .tile.go:only-child{grid-column:1/-1}
+  /* the six legal links in one centred row; two far-apart columns read as a table on a wide screen */
+  #lgl{display:flex;flex-wrap:wrap;justify-content:center;column-gap:28px}
+
+  /* booking and points */
+  .in2 main:not(:has(>#list)){width:min(100% - 64px,560px)}
+
+  /* the pop-up: a window in the middle, not a sheet from the bottom edge */
+  dialog,dialog.full{margin:auto;height:auto;max-height:min(88dvh,880px);border-radius:22px}
+  @media(prefers-reduced-motion:no-preference){
+    dialog[open]{transition:transform .22s var(--ease-out),opacity .22s var(--ease-out)}
+    @starting-style{dialog[open]{transform:translateY(12px) scale(.97);opacity:0}}
+    dialog.out{transform:translateY(6px) scale(.98);opacity:0;transition-duration:.16s}
+  }
+}
 </style></head><body class="in2">
 <header class="hd"><a class="ic" id="bk" href="index.html" data-al="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><a class="lo" href="index.html"><img src="../img/logo_DD_real.webp" width="688" height="395" alt="Delhi Darbar Costa Adeje"></a><button class="ic" id="lg"></button></header>
 <main class="col"><div class="top"><div><h1 class="t" data-t="h"></h1><p class="at">Costa Adeje</p><p class="w2" id="sub" data-t="sub"></p></div></div>
 <ol class="steps"><li class="rv"><h2 data-t="a"></h2><p data-t="ap"></p></li><li class="rv"><h2 id="sb" data-t="b"></h2><p id="bp" data-t="bp"></p></li><li class="rv" id="sc"><h2 data-t="c"></h2><p data-t="cp"></p></li></ol>
 <form class="me" id="f" novalidate><h2 data-t="m"></h2><label class="fl" id="fm"><span class="lb" data-t="em"></span><input id="em" type="email" inputmode="email" autocomplete="email" maxlength="90"></label><p class="priv"><span data-t="pv"></span> <button type="button" id="pv" data-t="pl"></button></p><button class="btn fill" data-t="go"></button><p class="hint" id="hint" role="status"></p></form></main>
 <nav class="bar" id="bar"><a class="btn line" id="mo" href="menu.html"></a><a class="btn fill" href="book.html" data-t="book"></a></nav><p class="toast" id="toast" role="status"></p>
-<script>window.DD={"h": {"id": "costa-adeje", "n": "Costa Adeje", "s": "Avenida Ernesto Sarti 147", "p": "+34 922 89 44 12", "o": 840, "c": 1410, "a": {"en": ["Avenida Ernesto Sarti 147", "38660 Costa Adeje"], "es": ["Avenida Ernesto Sarti 147", "38660 Costa Adeje"]}}, "p": {"on": false}};function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+<script>window.DD={"h": {"id": "costa-adeje", "n": "Costa Adeje", "s": "Avenida Ernesto Sarti 147", "p": "+34 922 89 44 12", "o": 840, "c": 1410, "a": {"en": ["Avenida Ernesto Sarti 147", "38660 Costa Adeje"], "es": ["Avenida Ernesto Sarti 147", "38660 Costa Adeje"]}, "y": 28.0853423, "x": -16.7321288, "km": null}, "p": {"on": false}};function hm(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
 function getL(){try{return localStorage.ddl||'en'}catch(e){return'en'}}function putL(l){try{localStorage.ddl=l}catch(e){}}
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -333,8 +419,8 @@ function longday(v,L){var p=v.split('-');return new Date(+p[0],p[1]-1,+p[2]).toL
 // names of houses and days never split over two lines
 function tied(n){return n.replace(/^(Costa|Santa|La) /,'$1 ').replace(/ de (la )?/,function(_,b){return' de '+(b?'la ':'')})}
 function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
-// half hours of one day, as Bhaart: first 30 minutes after opening, last at closing, today not before 30 minutes from now
-function slots(h,v){var o=[],n=clock(),m=v==n.d?n.m+30:0;for(var x=h.o+30;x<=h.c;x+=30)if(x>=m)o.push(x);return o}
+// half hours of one day: first 30 minutes after opening, last 30 minutes before closing (as api/lib/common.php dd_slot_ok), today not before 30 minutes from now
+function slots(h,v){var o=[],n=clock(),m=v==n.d?n.m+30:0;for(var x=h.o+30;x<=h.c-30;x+=30)if(x>=m)o.push(x);return o}
 // a Spanish number in nine digits, with or without +34, or a foreign one with its prefix
 function tel(v){v=v.trim();if(!/^\+?[\d\s().-]+$/.test(v))return false;var d=v.replace(/\D/g,'');if(/^(\+|00)/.test(v)){d=d.replace(/^00/,'');return d.slice(0,2)=='34'?/^34[6-9]\d{8}$/.test(d):d.length>7&&d.length<16}return/^[6-9]\d{8}$/.test(d)}
 function mailOk(v){return/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())}
@@ -343,11 +429,34 @@ function dishes(id){try{return JSON.parse(sessionStorage['ddc-'+id]||'[]').reduc
 function bad(el,msg){el.classList.add('bad');var p=document.createElement('span');p.className='fe';p.textContent=msg;var g=el.querySelector('legend');if(g&&el.classList.contains('st'))g.after(p);else el.appendChild(p);var i=el.querySelector('input,textarea');if(i){i.setAttribute('aria-invalid','true');if(i.id){p.id='fe-'+i.id;i.setAttribute('aria-describedby',p.id)}}}
 function good(el){el.classList.remove('bad');var p=el.querySelector('.fe');if(p)p.remove();var i=el.querySelector('[aria-invalid]');if(i){i.removeAttribute('aria-invalid');i.removeAttribute('aria-describedby')}}
 function wipe(r){[].forEach.call(r.querySelectorAll('.bad'),good)}
-function lead(r){var b=r.querySelector('.bad');if(!b)return;b.scrollIntoView({block:'center',behavior:STILL?'auto':'smooth'});var i=b.querySelector('input,textarea,button');if(i)i.focus({preventScroll:true})}
+function lead(r){var b=r.querySelector('.bad');if(!b)return;b.scrollIntoView({block:'center'});/* instant: a tap can cut a smooth scroll short and leave the error off screen */var i=b.querySelector('.tw input')||b.querySelector('input,textarea,button');if(i)i.focus({preventScroll:true})}
 // a name that is on both pages moves from one to the other
 function came(){var a=window.navigation&&navigation.activation;return a&&a.from&&a.from.url||''}
 function ptm(){var p=window.DD&&DD.p;return p&&p.on&&p.min_eur>0?p.min_eur.toFixed(2).replace('.',',')+'\u00a0€':''}
 function unmorph(){[].forEach.call(document.querySelectorAll('[style*="view-transition-name"]'),function(e){if(/^(word|name)$/.test(e.style.viewTransitionName))e.style.viewTransitionName=''})}
+// posts JSON to the house's server; any answer that is not ours (offline, no PHP) counts as 'down'
+function send(u,b,ok,no){fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(j){j&&j.ok?ok(j):no(j&&j.err||'down')},function(){no('down')})}
+// a choice made by tap brings the next empty step forward (a text box gets focus so the phone keyboard opens); keys never jump
+var tapT=0;addEventListener('pointerdown',function(){tapT=Date.now()},true);
+function next(el,blk){if(!el||Date.now()-tapT>1000)return;if(/^(INPUT|TEXTAREA)$/.test(el.tagName))return el.focus();setTimeout(function(){el.scrollIntoView({block:blk||'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})},120)}
+function hole(l){for(var i=0;i<l.length;i++){var x=document.getElementById(l[i]);if(x&&!x.value.trim())return x}}
+function roll(r){if(!r)return;var on=r.querySelector('[aria-pressed=true]');r.scrollLeft=on?Math.max(0,on.offsetLeft-r.offsetLeft-24):0}
+// phone: Spain, UK and Germany one tap away, every other country in the list; the guest types the number without its code
+var CC={},BY={},PIN=['ES','GB','DE'],TOP=['FR','IT','NL','BE','IE','PT','SE','NO','DK','FI','PL','CH','AT','US'],DN={},SORT={};
+'US1RU7GB44NO47AU61IT39FI358MA212RE262GP590CW599SH290AF93AL355DZ213AD376AO244AR54AM374AW297AT43AZ994BH973BD880BY375BE32BZ501BJ229BT975BO591BA387BW267BR55IO246BN673BG359BF226BI257KH855CM237CV238CF236TD235CL56CN86CO57KM269CK682CR506HR385CU53CY357CZ420CD243DK45DJ253TL670EC593EG20SV503GQ240ER291EE372ET251FK500FO298FJ679FR33PF689GA241GM220GE995DE49GH233GI350GR30GL299GT502GN224GW245GY592HT509HN504HK852HU36IS354IN91ID62IR98IQ964IE353IL972CI225JP81JO962KE254KI686XK383KW965KG996LA856LV371LB961LS266LR231LY218LI423LT370LU352MO853MK389MG261MW265MY60MV960ML223MT356MH692MR222MU230MX52FM691MD373MC377MN976ME382MZ258MM95NA264NR674NP977NL31NC687NZ64NI505NE227NG234NU683KP850OM968PK92PW680PS970PA507PG675PY595PE51PH63PL48PT351QA974CG242RO40RW250PM508WS685SM378ST239SA966SN221RS381SC248SL232SG65SK421SI386SB677SO252ZA27KR82SS211ES34LK94SD249SR597SZ268SE46CH41SY963TW886TJ992TZ255TH66TG228TK690TO676TN216TR90TM993TV688UG256UA380AE971UY598UZ998VU678VE58VN84WF681YE967ZM260ZW263MQ596GF594NF672CA1AS1AI1AG1BS1BB1BM1VG1KY1DM1DO1GD1GU1JM1MS1MP1PR1KN1LC1VC1SX1TT1TC1VI1KZ7GG44JE44IM44SJ47CX61CC61VA39AX358EH212YT262BL590MF590BQ599'.replace(/([A-Z]{2})(\d+)/g,function(m,c,n){CC[c]=n;BY[n]=BY[n]||c});
+function cname(c,L){try{return(DN[L]=DN[L]||new Intl.DisplayNames([L],{type:'region'})).of(c)}catch(e){return c}}
+function list(L){return SORT[L]=SORT[L]||Object.keys(CC).sort(function(a,b){return cname(a,L).localeCompare(cname(b,L),L)})}
+function opts(l,r,L){return l.map(function(c){return'<option value="'+c+'"'+(c==r?' selected':'')+'>'+esc(cname(c,L))+' +'+CC[c]+'</option>'}).join('')}
+// '+44 7700…' or '0044 7700…' -> ['GB','7700…']; codes are prefix-free, so the first match is the country
+function cut(v,r){var m=v.match(/^\s*(?:\+|00)\s*([\d\s().-]*)/);if(!m)return null;var d=m[1].replace(/\D/g,'');for(var i=1;i<4&&i<=d.length;i++){var k=d.slice(0,i);if(BY[k])return[CC[r]==k?r:BY[k],v.replace(new RegExp('^\\s*(?:\\+|00)\\s*'+k.split('').join('[\\s().-]*')+'[\\s().-]*'),'')]}return null}
+function phoneF(w,id,r,v,lab,L){var c=cut(v||'',r);if(c){r=c[0];v=c[1]}if(!CC[r])r='ES';var pin=PIN.indexOf(r)>=0,o=L=='es'?'Otro':'Other',k=L=='es'?'País':'Country';
+return'<div class="fl ph" id="'+w+'" data-r="'+r+'" data-o="'+o+'"><label class="lb" for="'+id+'">'+lab+'</label><div class="chips cc">'+PIN.map(function(c){return'<button type="button" data-cc="'+c+'" aria-pressed="'+(c==r)+'" aria-label="'+esc(cname(c,L))+' +'+CC[c]+'">+'+CC[c]+'</button>'}).join('')+'<span class="more'+(pin?'':' on')+'"><i>'+(pin?o:'+'+CC[r])+'</i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg><select aria-label="'+k+'"><option value="" disabled'+(pin?' selected':'')+'>'+k+'</option>'+opts(TOP,r,L)+'<option disabled>──────</option>'+opts(list(L),r,L)+'</select></span></div><div class="tw"><b>+'+CC[r]+'</b><input id="'+id+'" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="'+esc(v||'')+'"></div></div>'}
+function setCC(p,r){var pin=PIN.indexOf(r)>=0,m=p.querySelector('.more');p.dataset.r=r;[].forEach.call(p.querySelectorAll('[data-cc]'),function(b){b.setAttribute('aria-pressed',b.dataset.cc==r)});m.classList.toggle('on',!pin);m.firstChild.textContent=pin?p.dataset.o:'+'+CC[r];p.querySelector('select').value=pin?'':r;p.querySelector('.tw b').textContent='+'+CC[r]}
+// shortcut: only a leading 0 trunk prefix is dropped (not Russia's 8), add per-country rules if guests hit it
+function telFull(id){var e=document.getElementById(id);if(!e)return'';var v=e.value.trim(),r=e.closest('.ph').dataset.r;return/^(\+|00)/.test(v)?v:'+'+CC[r]+' '+(r=='IT'||r=='SM'?v:v.replace(/^0/,''))}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cc]');if(!b)return;var p=b.closest('.ph');setCC(p,b.dataset.cc);next(p.querySelector('.tw input'))});
+document.addEventListener('change',function(e){var s=e.target,p=s.closest&&s.closest('.ph');if(p&&s.tagName=='SELECT'&&s.value)setCC(p,s.value)});
+document.addEventListener('input',function(e){var i=e.target,p=i.closest&&i.closest('.ph');if(!p||i.tagName!='INPUT')return;var c=cut(i.value,p.dataset.r);if(c){setCC(p,c[0]);i.value=c[1]}});
 addEventListener('pageshow',function(e){if(e.persisted&&!window.VT)unmorph()});
 
 var STILL=matchMedia('(prefers-reduced-motion:reduce)').matches;
